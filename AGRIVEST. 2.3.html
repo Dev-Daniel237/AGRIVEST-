@@ -1,0 +1,3110 @@
+<!DOCTYPE html>
+<html lang="fr">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>AGRIVEST | Investissement Agricole</title>
+
+    <style>
+    /* =================================
+   1. RÉGLAGES GÉNÉRAUX
+================================= */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    color: #26352c;
+    background-color: #ffffff;
+}
+
+
+/* =================================
+   2. BARRE DE NAVIGATION
+================================= */
+
+.navbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 20px 7%;
+    background-color: white;
+}
+
+/* LOGO */
+
+.logo {
+    font-size: 50px;
+    font-weight: bold;
+    color: #174d2b;
+}
+
+.logo span {
+    color: #73a942;
+}
+
+/* LIENS DE NAVIGATION */
+
+.nav-links {
+    display: flex;
+    list-style: none;
+    gap: 15px;
+}
+
+.nav-links a {
+    text-decoration: none;
+    color: #174d2b;
+    font-size: 14px;
+    font-weight: bold;
+    background-color: #edf5e8;
+    padding: 12px 18px;
+    border-radius: 8px;
+    display: block;
+}
+
+/* EFFET AU SURVOL */
+
+.nav-links a:hover {
+    background-color: #174d2b;
+    color: white;
+}
+
+/* BOUTONS DE COMPTE */
+
+.nav-buttons {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+}
+
+.nav-buttons a {
+    text-decoration: none;
+    white-space: nowrap;
+    
+}
+
+.login {
+    color: #174d2b;
+    border: 1px solid black;
+    border-radius: 35px;
+    padding: 11px 18px;
+    margin-top: 20px;
+}
+
+.register {
+    background-color: #174d2b;
+    color: white;
+    padding: 11px 18px;
+    border-radius: 35px;
+    margin-top: 20px;
+}
+
+
+/* =================================
+   3. SECTION PRINCIPALE (HERO)
+================================= */
+
+.hero {
+    background:
+        linear-gradient(
+            rgba(0, 0, 0, 0.4),
+            rgba(0, 0, 0, 0.4)
+        ),
+        url("https://i.postimg.cc/cCyS9p0j/Screenshot-20261203-050024.jpg");
+
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+
+    min-height: 500px;
+    padding: 100px 7%;
+    color: white;
+}
+
+.hero-content {
+    max-width: 650px;
+}
+
+.subtitle {
+    color: #b8e18d;
+    font-weight: bold;
+    margin-bottom: 20px;
+    letter-spacing: 2px;
+}
+
+.hero h1 {
+    font-size: 48px;
+    line-height: 1.2;
+    margin-bottom: 20px;
+}
+
+.hero h1 span {
+    color: #b8e18d;
+}
+
+.description {
+    font-size: 17px;
+    line-height: 1.7;
+    margin-bottom: 30px;
+    color: #e0e9e1;
+}
+
+.hero-buttons a {
+    display: inline-block;
+    text-decoration: none;
+    padding: 14px 20px;
+    border-radius: 5px;
+    margin-right: 10px;
+    margin-bottom: 10px;
+}
+
+.btn-primary {
+    background-color: #a5d66d;
+    color: #173c24;
+}
+
+.btn-secondary {
+    border: 1px solid white;
+    color: white;
+}
+
+
+/* =================================
+   4. SECTION SERVICES
+================================= */
+
+.services {
+    padding: 70px 7%;
+    text-align: center;
+}
+
+.services h2 {
+    font-size: 30px;
+    margin-bottom: 15px;
+    color: #174d2b;
+}
+
+.section-description {
+    color: #777;
+    margin-bottom: 40px;
+}
+
+.service-container {
+    display: flex;
+    justify-content: center;
+    gap: 25px;
+}
+
+.service-card {
+    border: 1px solid #e5e5e5;
+    padding: 30px;
+    width: 350px;
+    border-radius: 10px;
+    text-align: left;
+}
+
+.icon {
+    font-size: 40px;
+    margin-bottom: 15px;
+}
+
+.service-card h3 {
+    margin-bottom: 15px;
+    color: #174d2b;
+}
+
+.service-card p {
+    color: #777;
+    line-height: 1.6;
+    margin-bottom: 20px;
+}
+
+.service-card a {
+    text-decoration: none;
+    color: #397b3e;
+    font-weight: bold;
+}
+
+
+/* =================================
+   5. PIED DE PAGE
+================================= */
+
+footer {
+    background-color: #123d25;
+    color: white;
+    padding: 25px;
+    text-align: center;
+}
+
+
+/* =================================
+   6. ADAPTATION AUX ÉCRANS MOYENS
+================================= */
+
+@media (max-width: 1100px) {
+
+    .navbar {
+        display: grid;
+        grid-template-columns: minmax(0, 1fr) auto;
+        align-items: center;
+        row-gap: 25px;
+        padding: 20px 5%;
+    }
+
+    .logo {
+        grid-column: 1;
+        font-size: 35px;
+    }
+
+    .nav-buttons {
+        grid-column: 2;
+        display: flex;
+        align-items: center;
+        gap: 10px;
+    }
+
+    .nav-buttons a {
+        margin: 0;
+    }
+
+    .nav-links {
+        grid-column: 1 / -1;
+        display: flex;
+        justify-content: space-between;
+        gap: 10px;
+    }
+
+    .nav-links a {
+        white-space: nowrap;
+    }
+}
+
+
+/* =================================
+   7. ADAPTATION AUX MOBILES
+================================= */
+
+@media (max-width: 768px) {
+
+    /* BARRE DE NAVIGATION */
+
+    .navbar {
+        display: grid;
+        grid-template-columns: minmax(0, 1fr) auto;
+        align-items: center;
+        padding: 20px 5%;
+        row-gap: 0;
+    }
+
+    /* LOGO */
+
+    .logo {
+        grid-column: 1;
+        font-size: 22px;
+    }
+
+    /* BOUTONS DE COMPTE */
+
+    .nav-buttons {
+        grid-column: 2;
+        display: flex;
+        align-items: center;
+        gap: 8px;
+    }
+
+    .nav-buttons a {
+        padding: 9px 10px;
+        font-size: 12px;
+        white-space: nowrap;
+        margin-top: 10px;
+    }
+
+    /* LIENS DE NAVIGATION */
+
+    .nav-links {
+        grid-column: 1 / -1;
+        display: flex;
+        flex-wrap: nowrap;
+        justify-content: space-between;
+        gap: 5px;
+        width: 100%;
+        margin-top: 30px;
+    }
+
+    .nav-links a {
+        display: block;
+        text-align: center;
+        padding: 9px 5px;
+        font-size: 11px;
+        font-weight: bold;
+        white-space: nowrap;
+    }
+
+    /* SECTION PRINCIPALE */
+
+    .hero {
+        padding: 70px 7%;
+    }
+
+    .hero h1 {
+        font-size: 34px;
+    }
+
+    /* SECTION SERVICES */
+
+    .service-container {
+        flex-direction: column;
+        align-items: center;
+    }
+
+    .service-card {
+        width: 100%;
+    }
+
+}
+
+/* 8. COMPTE ET ESPACE UTILISATEUR */
+[hidden] { display: none !important; }
+.auth { background: #edf5e8; padding: 50px 5%; min-height: 70vh; }
+.box { max-width: 420px; margin: 0 auto; background: white; padding: 30px; border-radius: 12px; }
+.box h2 { color: #174d2b; margin-bottom: 15px; }
+.box label { display: block; font-weight: bold; margin: 14px 0 6px; font-size: 14px; }
+.box input { width: 100%; padding: 12px; border: 1px solid #bbb; border-radius: 8px; font-size: 16px; }
+.box button { width: 100%; margin-top: 20px; padding: 13px; border: 0; border-radius: 35px; background: #174d2b; color: white; font-size: 15px; cursor: pointer; }
+.box p { margin-top: 15px; line-height: 1.6; overflow-wrap: anywhere; }
+.box a { color: #397b3e; font-weight: bold; }
+.error { color: #b3261e; }
+
+/* 9. ICÔNE DE PROFIL ET MESSAGE DE CONFIRMATION */
+.nav-buttons a.avatar { display: flex; align-items: center; justify-content: center; width: 42px; height: 42px; padding: 0; margin-top: 20px; border-radius: 50%; background: #73a942; color: white; font-size: 18px; font-weight: bold; }
+
+/* ===== PROFIL ===== */
+.profile { background: #edf5e8; padding: 40px 5% 60px; min-height: 70vh; }
+.pf-wrap { max-width: 860px; margin: 0 auto; display: grid; gap: 20px; }
+.pf-head { display: flex; align-items: center; gap: 20px; background: linear-gradient(135deg, #174d2b, #397b3e); color: white; padding: 28px; border-radius: 16px; }
+.pf-avatar { flex: none; width: 84px; height: 84px; border-radius: 50%; background: #73a942; border: 4px solid rgba(255,255,255,0.35); display: flex; align-items: center; justify-content: center; font-size: 38px; font-weight: bold; }
+.pf-id h2 { font-size: 24px; margin-bottom: 6px; overflow-wrap: anywhere; }
+.pf-id p { margin-top: 6px; font-size: 14px; opacity: 0.92; overflow-wrap: anywhere; }
+.pf-badge { display: inline-block; background: rgba(255,255,255,0.2); padding: 4px 12px; border-radius: 20px; font-size: 13px; margin-right: 8px; }
+.pf-stats { display: grid; grid-template-columns: repeat(4, 1fr); gap: 12px; }
+.pf-stat { background: white; border-radius: 12px; padding: 16px 12px; text-align: center; }
+.pf-stat strong { display: block; font-size: 20px; color: #174d2b; margin-bottom: 4px; overflow-wrap: anywhere; }
+.pf-stat span { font-size: 13px; color: #777; }
+.pf-card { background: white; border-radius: 14px; padding: 24px; }
+.pf-card h3 { color: #174d2b; margin-bottom: 14px; font-size: 19px; }
+.pf-empty { text-align: center; color: #666; line-height: 1.6; padding: 10px 0 4px; }
+.pf-empty .invest-button { margin-top: 14px; padding: 12px 22px; }
+.pf-list { list-style: none; }
+.pf-list li { display: flex; justify-content: space-between; gap: 10px; padding: 12px 0; border-bottom: 1px solid #e5e5e5; }
+.pf-list li:last-child { border-bottom: 0; }
+.pf-card label { display: block; font-weight: bold; margin: 14px 0 6px; font-size: 14px; }
+.pf-card input, .pf-card select { width: 100%; padding: 12px; border: 1px solid #bbb; border-radius: 8px; font-size: 16px; background: white; }
+.pf-card input[readonly] { background: #f3f3f3; color: #777; }
+.pf-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 0 16px; }
+.pf-btn { margin-top: 20px; padding: 13px 28px; border: 0; border-radius: 35px; background: #174d2b; color: white; font-size: 15px; cursor: pointer; }
+.pf-btn:hover { background: #73a942; }
+.pf-btn.out { background: white; color: #174d2b; border: 2px solid #174d2b; }
+.pf-btn.danger { background: white; color: #b3261e; border: 2px solid #b3261e; }
+.pf-actions { display: flex; flex-wrap: wrap; gap: 12px; }
+.pf-msg { margin-top: 12px; font-size: 14px; color: #b3261e; min-height: 18px; }
+@media (max-width: 700px) {
+    .pf-head { flex-direction: column; text-align: center; padding: 24px 16px; }
+    .pf-stats { grid-template-columns: repeat(2, 1fr); }
+    .pf-grid { grid-template-columns: 1fr; }
+    .pf-btn { width: 100%; }
+}
+
+
+.pf-back { display: inline-block; color: #174d2b; font-weight: bold; text-decoration: none; }
+.pf-lien { display: flex; flex-wrap: wrap; gap: 12px; }
+.pf-lien .invest-button { flex: 1; min-width: 220px; }
+.mp-tabs { display: flex; gap: 8px; margin-bottom: 14px; }
+.mp-tab { flex: 1; padding: 12px 8px; border: 2px solid #174d2b; border-radius: 35px; background: white; color: #174d2b; font-size: 15px; font-weight: bold; cursor: pointer; }
+.mp-tab.on { background: #174d2b; color: white; }
+.mp-chips { display: flex; flex-wrap: wrap; gap: 8px; margin-bottom: 16px; }
+.mp-chip { padding: 7px 16px; border: 1px solid #bbb; border-radius: 20px; background: white; font-size: 14px; cursor: pointer; }
+.mp-chip.on { background: #73a942; border-color: #73a942; color: white; }
+.mp-item { border: 1px solid #e0e0e0; border-radius: 12px; padding: 16px; margin-bottom: 14px; }
+.mp-top { display: flex; justify-content: space-between; align-items: flex-start; gap: 10px; margin-bottom: 10px; }
+.mp-top h4 { color: #174d2b; font-size: 17px; overflow-wrap: anywhere; }
+.mp-badge { flex: none; padding: 4px 12px; border-radius: 20px; font-size: 12px; font-weight: bold; }
+.mp-badge.en-cours { background: #fff3cd; color: #8a6100; }
+.mp-badge.termine { background: #d9efd9; color: #174d2b; }
+.mp-row { display: flex; justify-content: space-between; gap: 10px; padding: 5px 0; font-size: 14px; }
+.mp-row span { color: #777; }
+.mp-bar { height: 10px; background: #e6e6e6; border-radius: 10px; overflow: hidden; margin: 6px 0 2px; }
+.mp-bar div { height: 100%; background: #73a942; }
+.mp-item a.invest-button { margin-top: 12px; padding: 10px 20px; font-size: 14px; }
+
+/* ===== MES INVESTISSEMENTS / HISTORIQUE / SIMULATEUR ===== */
+#mes-projets [hidden], #historique [hidden] { display: none !important; }
+.iv-panel { display: grid; gap: 18px; }
+.pf-nav { display: flex; justify-content: space-between; flex-wrap: wrap; gap: 8px 20px; }
+.iv-hero { background: #174d2b; color: white; border-radius: 18px; padding: 26px 24px; }
+.iv-hero p.iv-titre-hero { font-size: 15px; opacity: 0.85; }
+.iv-total { font-size: 40px; font-weight: bold; margin: 6px 0 12px; letter-spacing: -0.5px; overflow-wrap: anywhere; }
+.iv-total small { font-size: 18px; font-weight: normal; opacity: 0.85; letter-spacing: 0; }
+.iv-gain { display: inline-block; background: #73a942; color: #0f2f1a; font-weight: bold; font-size: 14px; padding: 6px 14px; border-radius: 20px; margin: 0 6px 6px 0; }
+.iv-gain.clair { background: rgba(255,255,255,0.18); color: white; }
+.iv-regle { background: white; border-left: 6px solid #73a942; border-radius: 12px; padding: 14px 16px; font-size: 14.5px; line-height: 1.5; }
+.iv-regle strong { color: #174d2b; }
+.iv-sous { color: #6b756e; font-size: 14px; margin: -8px 0 14px; }
+.iv-periodes, .iv-filtres { display: flex; flex-wrap: wrap; gap: 8px; }
+.iv-periodes { margin-bottom: 14px; }
+.iv-chip { padding: 7px 16px; border: 1px solid #b9c2b3; border-radius: 20px; background: white; font-size: 14px; cursor: pointer; color: #26352c; }
+.iv-chip[aria-pressed="true"] { background: #174d2b; border-color: #174d2b; color: white; }
+.iv-lecture { background: #edf5e8; border-radius: 12px; padding: 12px 14px; margin-bottom: 8px; min-height: 84px; }
+.iv-lecture strong { display: block; font-size: 22px; color: #174d2b; }
+.iv-lecture .iv-date { font-size: 13px; color: #6b756e; }
+.iv-lecture ul { list-style: none; margin-top: 4px; font-size: 13.5px; }
+svg.iv-courbe { display: block; width: 100%; height: auto; touch-action: pan-y; cursor: crosshair; }
+.iv-courbe .grille { stroke: #e1e6dd; stroke-width: 1; }
+.iv-courbe .axe { fill: #6b756e; font-size: 12px; }
+.iv-courbe .aire { fill: #dcebd3; }
+.iv-courbe .trait { fill: none; stroke: #397b3e; stroke-width: 3; stroke-linejoin: round; stroke-linecap: round; }
+.iv-courbe .marque { fill: #e0a100; stroke: white; stroke-width: 2; }
+.iv-courbe .point { fill: #174d2b; stroke: white; stroke-width: 3; }
+.iv-courbe .repere { stroke: #174d2b; stroke-width: 1.5; stroke-dasharray: 4 4; }
+.iv-aide { font-size: 12.5px; color: #6b756e; margin-top: 6px; }
+.iv-chiffres { display: grid; grid-template-columns: repeat(4, 1fr); gap: 12px; }
+.iv-chiffre { background: white; border-radius: 14px; padding: 16px 14px; }
+.iv-chiffre span { display: block; font-size: 13px; color: #6b756e; margin-bottom: 4px; }
+.iv-chiffre strong { font-size: 18px; color: #174d2b; overflow-wrap: anywhere; }
+.iv-chiffre small { display: block; font-size: 12.5px; color: #6b756e; margin-top: 2px; }
+.iv-h2 { font-size: 20px; color: #174d2b; margin-top: 6px; }
+.iv-liste { display: grid; gap: 16px; }
+.iv-projet { background: white; border-radius: 16px; padding: 18px; }
+.iv-tete { display: flex; gap: 14px; align-items: center; }
+.iv-tete img { flex: none; width: 66px; height: 66px; object-fit: cover; border-radius: 12px; background: #e1e6dd; }
+.iv-tete h4 { font-size: 17px; color: #174d2b; line-height: 1.3; margin-bottom: 6px; }
+.iv-img-vide { flex: none; width: 66px; height: 66px; border-radius: 12px; background: #edf5e8; display: flex; align-items: center; justify-content: center; font-size: 30px; }
+.iv-badge { display: inline-block; padding: 3px 12px; border-radius: 20px; font-size: 12px; font-weight: bold; }
+.iv-badge.cours { background: #d9efd9; color: #174d2b; }
+.iv-badge.termine { background: #fff3cd; color: #8a6100; }
+.iv-infos { display: grid; grid-template-columns: 1fr 1fr; gap: 12px 16px; margin: 16px 0 6px; }
+.iv-infos span { display: block; font-size: 12.5px; color: #6b756e; }
+.iv-infos strong { font-size: 16px; }
+.iv-infos .gains strong { color: #397b3e; }
+.iv-duree { margin-top: 14px; }
+.iv-duree .l { display: flex; justify-content: space-between; gap: 10px; font-size: 13.5px; margin-bottom: 6px; }
+.iv-barre { height: 12px; background: #e6e9e2; border-radius: 12px; overflow: hidden; }
+.iv-barre div { height: 100%; background: #73a942; }
+.iv-barre.finie div { background: #397b3e; }
+.iv-retrait { margin-top: 12px; font-size: 14px; color: #6b756e; }
+.iv-retrait strong { color: #26352c; }
+.iv-bouton { display: inline-block; margin-top: 12px; background: #174d2b; color: white; border: 0; font-weight: bold; font-size: 15px; padding: 13px 26px; border-radius: 8px; cursor: pointer; }
+.iv-bouton:hover { background: #73a942; }
+.iv-projet details { margin-top: 14px; border-top: 1px solid #e1e6dd; padding-top: 12px; }
+.iv-projet summary { cursor: pointer; font-weight: bold; color: #174d2b; font-size: 15px; }
+.iv-projet details ul { list-style: none; margin-top: 8px; }
+.iv-projet details li { display: flex; justify-content: space-between; gap: 10px; padding: 9px 0; border-bottom: 1px solid #e1e6dd; font-size: 14px; }
+.iv-projet details li:last-child { border-bottom: 0; }
+.iv-projet details li strong { color: #397b3e; }
+.iv-projet .txt { color: #6b756e; font-size: 14px; margin-top: 8px; }
+.iv-vide { background: white; border-radius: 16px; padding: 28px 20px; text-align: center; color: #666; line-height: 1.6; }
+.iv-vide .invest-button { margin-top: 14px; }
+/* historique */
+.hi-mois { font-size: 14px; color: #6b756e; margin: 18px 0 4px; text-transform: capitalize; }
+.hi-ligne { display: flex; align-items: center; gap: 12px; padding: 12px 0; border-bottom: 1px solid #e1e6dd; }
+.hi-icone { flex: none; width: 40px; height: 40px; border-radius: 50%; background: #edf5e8; display: flex; align-items: center; justify-content: center; font-size: 18px; }
+.hi-texte { flex: 1; min-width: 0; }
+.hi-texte strong { display: block; font-size: 15px; overflow-wrap: anywhere; }
+.hi-texte span { font-size: 13px; color: #6b756e; }
+.hi-montant { text-align: right; font-weight: bold; font-size: 15px; white-space: nowrap; }
+.hi-montant.plus { color: #397b3e; }
+.hi-montant.moins { color: #b3261e; }
+/* simulateur */
+.simu { margin: 22px 0; background: #edf5e8; border-radius: 12px; padding: 18px; }
+.simu h3 { color: #174d2b; font-size: 18px; margin-bottom: 4px; }
+.simu .simu-sous { font-size: 14px; color: #555; margin-bottom: 12px; }
+.simu label { display: block; font-weight: bold; font-size: 14px; margin-bottom: 6px; }
+.simu input { width: 100%; padding: 12px; border: 1px solid #bbb; border-radius: 8px; font-size: 16px; background: white; }
+.simu-chips { display: flex; flex-wrap: wrap; gap: 8px; margin: 10px 0 14px; }
+.simu-chip { padding: 7px 14px; border: 1px solid #b9c2b3; border-radius: 20px; background: white; font-size: 14px; cursor: pointer; }
+.simu-res div { display: flex; justify-content: space-between; gap: 10px; padding: 9px 0; border-bottom: 1px solid #cfdcc8; font-size: 15px; }
+.simu-res div:last-child { border-bottom: 0; }
+.simu-res strong { color: #174d2b; text-align: right; }
+.simu .simu-min { color: #b3261e; font-size: 14px; margin-bottom: 8px; }
+.simu .simu-note { font-size: 12.5px; color: #666; margin-top: 10px; line-height: 1.5; }
+@media (max-width: 700px) {
+    .iv-total { font-size: 32px; }
+    .iv-chiffres { grid-template-columns: 1fr 1fr; }
+}
+
+/* ===== LOUER DU MATÉRIEL ===== */
+.lm-page { background: #edf5e8; padding: 28px 5% 60px; min-height: 70vh; }
+.lm-wrap { max-width: 1000px; margin: 0 auto; }
+.lm-intro { background: #174d2b; color: white; border-radius: 18px; padding: 28px 24px; margin-bottom: 22px; }
+.lm-intro h1 { font-size: 28px; margin-bottom: 8px; }
+.lm-intro p { opacity: 0.9; font-size: 15.5px; max-width: 560px; }
+.lm-points { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 16px; }
+.lm-points span { background: rgba(255,255,255,0.16); padding: 6px 14px; border-radius: 20px; font-size: 13.5px; }
+.lm-filtres { display: flex; flex-wrap: wrap; gap: 8px; margin-bottom: 18px; }
+.lm-chip { padding: 8px 16px; border: 1px solid #b9c2b3; border-radius: 20px; background: white; font-size: 14px; cursor: pointer; color: #26352c; }
+.lm-chip[aria-pressed="true"] { background: #174d2b; border-color: #174d2b; color: white; }
+.lm-grille { display: grid; grid-template-columns: repeat(auto-fill, minmax(280px, 1fr)); gap: 18px; }
+.lm-carte { background: white; border-radius: 16px; overflow: hidden; display: flex; flex-direction: column; }
+.lm-visuel { height: 130px; background: linear-gradient(135deg, #dcebd3, #c5dfb8); display: flex; align-items: center; justify-content: center; font-size: 58px; }
+.lm-visuel img { width: 100%; height: 100%; object-fit: cover; }
+.lm-corps { padding: 18px; display: flex; flex-direction: column; flex: 1; }
+.lm-cat { font-size: 12px; font-weight: bold; color: #397b3e; text-transform: uppercase; letter-spacing: 0.4px; }
+.lm-corps h2 { font-size: 19px; color: #174d2b; margin: 4px 0 8px; }
+.lm-desc { font-size: 14.5px; color: #4a554d; flex: 1; line-height: 1.5; }
+.lm-dispo { display: inline-block; margin-top: 10px; font-size: 12.5px; font-weight: bold; color: #397b3e; }
+.lm-dispo::before { content: "● "; }
+.lm-prix { display: flex; justify-content: space-between; align-items: center; margin-top: 14px; padding-top: 12px; border-top: 1px solid #e1e6dd; }
+.lm-prix span { font-size: 13px; color: #6b756e; }
+.lm-prix strong { font-size: 18px; color: #174d2b; }
+.lm-bouton { margin-top: 14px; width: 100%; padding: 14px; border: 0; border-radius: 8px; background: #174d2b; color: white; font-size: 16px; font-weight: bold; cursor: pointer; }
+.lm-bouton:hover { background: #73a942; }
+a.lm-bouton { display: block; text-align: center; text-decoration: none; }
+.lm-bouton.lm-gris { background: white; color: #174d2b; border: 2px solid #174d2b; }
+#lm-dlg { border: 0; border-radius: 18px; padding: 0; width: min(520px, 94vw); max-height: 92vh; margin: auto; color: #26352c; }
+#lm-dlg::backdrop { background: rgba(15,35,22,0.55); }
+.lm-dlg { padding: 24px; max-height: 92vh; overflow-y: auto; }
+.lm-dlg-tete { display: flex; justify-content: space-between; align-items: flex-start; gap: 10px; margin-bottom: 4px; }
+.lm-dlg h3 { font-size: 21px; color: #174d2b; }
+.lm-fermer { flex: none; width: 38px; height: 38px; border: 0; border-radius: 50%; background: #edf5e8; font-size: 20px; cursor: pointer; color: #174d2b; }
+.lm-sous { color: #6b756e; font-size: 14px; margin-bottom: 8px; }
+.lm-dlg label { display: block; font-weight: bold; font-size: 14px; margin: 14px 0 6px; }
+.lm-dlg input { width: 100%; padding: 12px; border: 1px solid #bbb; border-radius: 8px; font-size: 16px; background: white; }
+.lm-tel { display: flex; gap: 8px; }
+.lm-tel select { flex: none; width: 128px; padding: 12px 8px; border: 1px solid #bbb; border-radius: 8px; font-size: 16px; background: white; color: #26352c; }
+.lm-tel input { flex: 1; min-width: 0; }
+.lm-deux { display: grid; grid-template-columns: 1fr 1fr; gap: 0 14px; }
+.lm-jours { display: flex; align-items: center; gap: 10px; }
+.lm-jours button { flex: none; width: 46px; height: 46px; border: 1px solid #b9c2b3; border-radius: 8px; background: white; font-size: 22px; cursor: pointer; color: #174d2b; }
+.lm-jours input { text-align: center; }
+.lm-recap { background: #edf5e8; border-radius: 12px; padding: 14px 16px; margin-top: 18px; }
+.lm-recap div { display: flex; justify-content: space-between; gap: 10px; padding: 5px 0; font-size: 14.5px; }
+.lm-recap div.lm-total { border-top: 1px solid #cfdcc8; margin-top: 6px; padding-top: 10px; font-size: 17px; }
+.lm-recap strong { color: #174d2b; text-align: right; }
+.lm-erreur { color: #b3261e; font-size: 14px; margin-top: 10px; min-height: 18px; }
+.lm-succes { text-align: center; padding: 10px 0; }
+.lm-coche { width: 64px; height: 64px; border-radius: 50%; background: #397b3e; color: white; font-size: 34px; display: flex; align-items: center; justify-content: center; margin: 0 auto 14px; }
+.lm-succes p { color: #4a554d; margin: 8px 0; }
+@media (max-width: 600px) {
+    .lm-intro h1 { font-size: 23px; }
+    .lm-deux { grid-template-columns: 1fr; }
+}
+
+.toast { position: fixed; left: 50%; bottom: 25px; transform: translateX(-50%); width: max-content; max-width: 90%; background: #174d2b; color: white; padding: 14px 20px; border-radius: 35px; box-shadow: 0 6px 20px rgba(0,0,0,0.25); z-index: 10; }
+@media (max-width: 1100px) { .logo, .nav-buttons { grid-row: 1; } .nav-links { grid-row: 2; } .nav-buttons a.avatar { margin: 0; } }
+
+/* 10. PAGES INVESTISSEMENT ET PROJETS */
+#investissement, #projets { background: #f5f8f5; }
+.investment-hero {
+    min-height: 380px;
+    padding: 100px 8%;
+    background:
+        linear-gradient(
+            rgba(0, 40, 15, 0.75),
+            rgba(0, 40, 15, 0.75)
+        ),
+        url("https://images.unsplash.com/photo-1500382017468-9049fed747ef")
+        center/cover no-repeat;
+
+    color: white;
+    text-align: center;
+}
+.investment-hero h1 {
+    font-size: 42px;
+    margin-bottom: 20px;
+}
+.investment-hero p {
+    max-width: 650px;
+    margin: auto;
+    font-size: 18px;
+    line-height: 1.7;
+}
+.investment-hero a {
+    display: inline-block;
+    margin-top: 30px;
+    padding: 14px 25px;
+    background-color: #73a942;
+    color: white;
+    text-decoration: none;
+    border-radius: 6px;
+    font-weight: bold;
+}
+.investment-hero a:hover {
+    background-color: #174d2b;
+}
+.how-it-works {
+    padding: 70px 8%;
+    text-align: center;
+}
+.how-it-works h2, .investment-projects h2 {
+    color: #174d2b;
+    font-size: 30px;
+    margin-bottom: 40px;
+}
+.steps {
+    display: flex;
+    justify-content: center;
+    gap: 25px;
+}
+.step {
+    flex: 1;
+    background-color: white;
+    padding: 30px 20px;
+    border-radius: 10px;
+    box-shadow: 0 3px 12px rgba(0,0,0,0.06);
+}
+.step h3 {
+    color: #73a942;
+    margin-bottom: 15px;
+}
+.step p {
+    line-height: 1.6;
+    color: #666;
+}
+.investment-projects {
+    padding: 60px 8%;
+    text-align: center;
+    background-color: white;
+}
+@media (max-width: 1100px) {
+.steps {
+        flex-wrap: wrap;
+    }
+}
+@media (max-width: 768px) {
+.investment-hero {
+        padding: 75px 6%;
+    }
+.investment-hero h1 {
+        font-size: 30px;
+    }
+.investment-hero p {
+        font-size: 15px;
+    }
+.how-it-works, .investment-projects {
+        padding: 50px 6%;
+    }
+.how-it-works h2, .investment-projects h2 {
+        font-size: 25px;
+    }
+.steps {
+        flex-direction: column;
+    }
+.step {
+        width: 100%;
+    }
+}
+.projects-hero {
+    background:
+        linear-gradient(
+            rgba(0, 40, 15, 0.75),
+            rgba(0, 40, 15, 0.75)
+        ),
+        url("https://images.unsplash.com/photo-1500382017468-9049fed747ef")
+        center/cover no-repeat;
+
+    text-align: center;
+    color: white;
+    padding: 90px 7%;
+}
+.projects-hero h1 {
+    font-size: 38px;
+    margin-bottom: 20px;
+}
+.projects-hero p {
+    font-size: 17px;
+    line-height: 1.7;
+    max-width: 650px;
+    margin: auto;
+}
+.projects-section {
+    padding: 65px 7%;
+}
+.projects-section h2 {
+    color: #174d2b;
+    font-size: 30px;
+    text-align: center;
+    margin-bottom: 40px;
+}
+.projects-container {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 25px;
+}
+.project-card {
+    background-color: white;
+    border-radius: 12px;
+    overflow: hidden;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.08);
+    transition: transform 0.3s;
+    min-width: 0;
+}
+.project-card:hover {
+    transform: translateY(-5px);
+}
+.project-card img {
+    width: 100%;
+    height: 160px;
+    object-fit: cover;
+    display: block;
+}
+.project-info {
+    padding: 22px;
+    text-align: left;
+}
+.project-info h3 {
+    color: #174d2b;
+    font-size: 19px;
+    margin-bottom: 18px;
+    line-height: 1.4;
+}
+.project-info p {
+    color: #666;
+    font-size: 14px;
+    margin-bottom: 12px;
+    line-height: 1.5;
+}
+.progress-bar {
+    width: 100%;
+    height: 10px;
+    background-color: #e5e5e5;
+    border-radius: 10px;
+    overflow: hidden;
+    margin: 15px 0;
+}
+.progress {
+    height: 100%;
+    background-color: #73a942;
+    border-radius: 10px;
+}
+.project-info a {
+    display: block;
+    text-align: center;
+    text-decoration: none;
+    background-color: #174d2b;
+    color: white;
+    padding: 12px;
+    border-radius: 7px;
+    margin-top: 20px;
+    font-weight: bold;
+}
+.project-info a:hover {
+    background-color: #73a942;
+}
+@media (max-width: 1100px) {
+.projects-container {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+}
+@media (max-width: 768px) {
+.projects-hero {
+        padding: 70px 6%;
+    }
+.projects-hero h1 {
+        font-size: 28px;
+    }
+.projects-hero p {
+        font-size: 15px;
+    }
+.projects-section {
+        padding: 45px 6%;
+    }
+.projects-section h2 {
+        font-size: 25px;
+    }
+.projects-container {
+        grid-template-columns: 1fr;
+    }
+.project-card img {
+        height: 140px;
+    }
+.project-info {
+        padding: 18px;
+    }
+}
+
+/* 11. DÉTAILS DES PROJETS */
+.detail { background: #f5f7f3; padding: 25px 4% 50px; }
+.retour { max-width: 1100px; margin: 0 auto 20px; }
+.retour a { color: #397b3e; font-weight: bold; text-decoration: none; }
+.project-details { max-width: 1100px; margin: 0 auto; padding: 30px; display: flex; gap: 40px; align-items: flex-start; background: white; border-radius: 15px; box-shadow: 0 4px 15px rgba(0,0,0,0.08); }
+.project-image, .project-description { flex: 1; min-width: 0; }
+.project-image img { width: 100%; height: 350px; object-fit: cover; border-radius: 12px; }
+.project-description h1 { color: #174d2b; font-size: 28px; margin-bottom: 20px; }
+.project-description p { font-size: 16px; line-height: 1.7; margin: 15px 0; }
+.info, .financial-info { background: #eff4ec; border-radius: 10px; padding: 20px; margin-bottom: 25px; }
+.info h2, .financial-info h2 { color: #174d2b; font-size: 20px; }
+.detail .progress-bar { height: 12px; background: #ddd; }
+.invest-button { display: inline-block; text-decoration: none; background: #174d2b; color: white; padding: 14px 25px; border-radius: 8px; font-weight: bold; text-align: center; }
+.invest-button:hover { background: #73a942; }
+@media (max-width: 768px) {
+    .project-details { flex-direction: column; padding: 20px; gap: 25px; }
+    .project-image, .project-description { flex: none; width: 100%; }
+    .project-image img { height: 230px; }
+    .project-description h1 { font-size: 23px; }
+}
+
+/* 12. PAGE ACTIVE DANS LE MENU */
+.nav-links a.active, .nav-links a.active:hover { background-color: #1565c0; color: white; }
+</style>
+<style>
+/* PAGE PARTICIPER AU FINANCEMENT - intégrée depuis la page indépendante */
+    #participer {
+      --green: #174d2b;
+      --light-green: #73a942;
+      --pale: #edf5e8;
+      --page: #f4f7f2;
+      --text: #26332a;
+      --muted: #68756b;
+      --border: #dce5d9;
+      --white: #fff;
+    }
+
+    #participer .page-wrap {
+      width: min(1080px, 92%);
+      margin: 42px auto 60px;
+    }
+
+    .intro { margin-bottom: 25px; }
+    .eyebrow {
+      color: var(--light-green);
+      font-size: 13px;
+      font-weight: 800;
+      text-transform: uppercase;
+      letter-spacing: 1.3px;
+    }
+
+    h1 {
+      color: var(--green);
+      font-size: clamp(27px, 4vw, 36px);
+      margin: 7px 0;
+    }
+
+    .intro p { color: var(--muted); max-width: 680px; }
+
+    .layout {
+      display: grid;
+      grid-template-columns: minmax(0, .9fr) minmax(0, 1.1fr);
+      gap: 25px;
+      align-items: start;
+    }
+
+    .card {
+      background: var(--white);
+      border: 1px solid var(--border);
+      border-radius: 16px;
+      box-shadow: 0 8px 28px rgba(25, 55, 30, .06);
+      overflow: hidden;
+    }
+
+    .project-card { padding: 22px; }
+
+    .project-image {
+      width: 100%;
+      height: 205px;
+      object-fit: cover;
+      border-radius: 11px;
+      background: var(--pale);
+      display: block;
+      margin-bottom: 18px;
+    }
+
+    .project-tag {
+      display: inline-block;
+      background: var(--pale);
+      color: var(--green);
+      border-radius: 30px;
+      padding: 5px 11px;
+      font-size: 12px;
+      font-weight: 700;
+      margin-bottom: 9px;
+    }
+
+    .project-card h2 {
+      color: var(--green);
+      font-size: 21px;
+      margin-bottom: 8px;
+    }
+
+    .project-card .description {
+      color: var(--muted);
+      font-size: 14px;
+      margin-bottom: 18px;
+    }
+
+    .project-stat {
+      display: flex;
+      justify-content: space-between;
+      gap: 12px;
+      padding: 11px 0;
+      border-top: 1px solid #edf1eb;
+      font-size: 14px;
+    }
+
+    .project-stat span { color: var(--muted); }
+    .project-stat strong { color: var(--green); text-align: right; }
+
+    .form-card { padding: 26px; }
+    .form-card h2 {
+      color: var(--green);
+      font-size: 22px;
+      margin-bottom: 5px;
+    }
+
+    .form-subtitle {
+      color: var(--muted);
+      font-size: 14px;
+      margin-bottom: 22px;
+    }
+
+    .field { margin-bottom: 17px; }
+    label {
+      display: block;
+      color: #34463a;
+      font-weight: 700;
+      font-size: 14px;
+      margin-bottom: 7px;
+    }
+
+    input, select {
+      width: 100%;
+      min-height: 49px;
+      padding: 12px 13px;
+      border: 1px solid #cfdacf;
+      border-radius: 9px;
+      background: white;
+      color: var(--text);
+      font: inherit;
+      outline: none;
+    }
+
+    input:focus, select:focus {
+      border-color: var(--light-green);
+      box-shadow: 0 0 0 3px rgba(115, 169, 66, .14);
+    }
+
+    .input-hint {
+      display: block;
+      color: var(--muted);
+      font-size: 12px;
+      margin-top: 5px;
+    }
+
+    .phone-row {
+      display: grid;
+      grid-template-columns: minmax(135px, .9fr) minmax(0, 1.5fr);
+      gap: 8px;
+    }
+
+    .phone-row select { min-width: 0; }
+    .phone-row input { min-width: 0; }
+
+    .amount-presets {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px;
+      margin-top: 9px;
+    }
+
+    .amount-presets button {
+      border: 1px solid var(--border);
+      background: var(--pale);
+      color: var(--green);
+      border-radius: 7px;
+      padding: 7px 10px;
+      font-weight: 700;
+      cursor: pointer;
+    }
+
+    .amount-presets button:hover {
+      background: var(--green);
+      color: white;
+    }
+
+    .summary {
+      background: #f5f8f2;
+      border: 1px solid var(--border);
+      border-radius: 10px;
+      padding: 14px;
+      margin: 20px 0;
+    }
+
+    .summary-title {
+      color: var(--green);
+      font-weight: 800;
+      margin-bottom: 8px;
+    }
+
+    .summary-line {
+      display: flex;
+      justify-content: space-between;
+      gap: 12px;
+      font-size: 14px;
+      padding: 4px 0;
+    }
+
+    .summary-line span { color: var(--muted); }
+    .summary-line strong { text-align: right; }
+
+    .submit-btn {
+      width: 100%;
+      border: 0;
+      border-radius: 9px;
+      padding: 15px;
+      background: var(--green);
+      color: white;
+      font-size: 15px;
+      font-weight: 800;
+      cursor: pointer;
+      transition: .2s;
+    }
+
+    .submit-btn:hover { background: #23683a; }
+    .form-message {
+      display: none;
+      padding: 12px;
+      border-radius: 8px;
+      margin-top: 14px;
+      font-size: 13px;
+    }
+    .form-message.error {
+      display: block;
+      color: #8b2525;
+      background: #fff0f0;
+      border: 1px solid #f0caca;
+    }
+    .form-message.success {
+      display: block;
+      color: #205a30;
+      background: #edf8ee;
+      border: 1px solid #c8e5cc;
+    }
+
+    @media (max-width: 800px) {
+      #participer .layout { grid-template-columns: 1fr; }
+      #participer .page-wrap { margin-top: 28px; }
+    }
+
+    @media (max-width: 420px) {
+      #participer .form-card, #participer .project-card { padding: 18px; }
+      #participer .phone-row { grid-template-columns: 1fr; }
+    }
+  
+</style>
+</head>
+
+<body>
+
+    <!-- BARRE DE NAVIGATION -->
+
+    <header>
+        <nav class="navbar">
+
+            <div class="logo">
+                AGRI<span>VEST</span>
+            </div>
+
+            <ul class="nav-links">
+                <li><a href="#accueil">Accueil</a></li>
+                <li><a href="#investissement">Investissement</a></li>
+                <li><a href="#louer">Louer du matériel</a></li>
+                <li><a href="#">À propos</a></li>
+            </ul>
+
+            <div class="nav-buttons">
+                <a href="#connexion" class="login">Connexion</a>
+                <a href="#inscription" class="register">Créer un compte</a>
+                <a href="#espace" class="avatar" hidden></a>
+            </div>
+
+        </nav>
+    </header>
+
+
+    <main id="accueil">
+
+    <!-- SECTION PRINCIPALE -->
+
+    <section class="hero">
+
+        <div class="hero-content">
+
+            <p class="subtitle">BIENVENUE CHEZ AGRIVEST</p>
+
+            <h1>
+                Dynamisons l'agriculture
+                grâce à <span>l'investissement</span>
+            </h1>
+
+            <p class="description">
+                Accédez à des équipements agricoles à louer
+                et découvrez des opportunités de participation
+                au financement de projets agricoles.
+            </p>
+
+            <div class="hero-buttons">
+
+                <a href="#louer" class="btn-primary">
+                    Découvrir les équipements
+                </a>
+
+                <a href="#investissement" class="btn-secondary">
+                    Découvrir les investissements
+                </a>
+
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <!-- SECTION SERVICES -->
+
+    <section class="services">
+
+        <h2>Que recherchez-vous ?</h2>
+
+        <p class="section-description">
+            AGRIVEST facilite l'accès au matériel agricole
+            et au financement des équipements.
+        </p>
+
+        <div class="service-container">
+
+            <div class="service-card">
+
+                <div class="icon">🚜</div>
+
+                <h3>Louer du matériel</h3>
+
+                <p>
+                    Trouvez des machines et des équipements
+                    agricoles disponibles à la location.
+                </p>
+
+                <a href="#louer">Découvrir les équipements →</a>
+
+            </div>
+
+
+            <div class="service-card">
+
+                <div class="icon">🌱</div>
+
+                <h3>Investir dans l'agriculture</h3>
+
+                <p>
+                    Découvrez les projets de financement
+                    d'équipements agricoles et leurs conditions.
+                </p>
+
+                <a href="#projets">Découvrir les projets →</a>
+
+            </div>
+
+        </div>
+
+    </section>
+
+
+    </main>
+
+    <!-- PAGE INVESTISSEMENT -->
+    <main id="investissement" hidden>
+
+        <section class="investment-hero">
+            <h1>Investissez dans l'agriculture</h1>
+
+            <p>
+                Participez au financement d'équipements agricoles
+                et prenez part aux revenus générés par leur exploitation,
+                selon les conditions de chaque projet.
+            </p>
+
+            <a href="#projets">Découvrir les projets</a>
+        </section>
+
+        <section class="how-it-works">
+            <h2>Comment ça fonctionne ?</h2>
+
+            <div class="steps">
+
+                <div class="step">
+                    <h3>1. Découvrez</h3>
+                    <p>Explorez les différents projets agricoles disponibles.</p>
+                </div>
+
+                <div class="step">
+                    <h3>2. Participez</h3>
+                    <p>Choisissez un projet et contribuez à son financement.</p>
+                </div>
+
+                <div class="step">
+                    <h3>3. Suivez</h3>
+                    <p>Suivez les performances et les revenus générés par le projet.</p>
+                </div>
+
+            </div>
+        </section>
+
+        <section class="investment-projects">
+
+            <h2>Nos projets d'investissement</h2>
+
+            <p class="section-description"><a href="#projets" class="invest-button">Voir les projets disponibles →</a></p>
+
+        </section>
+
+    </main>
+
+    <!-- PAGE PROJETS -->
+    <main id="projets" hidden>
+    <!-- INTRODUCTION -->
+
+    <section class="projects-hero">
+
+        <h1>Nos projets d'investissement</h1>
+
+        <p>
+            Découvrez les équipements agricoles à financer
+            et participez au développement de l'agriculture.
+        </p>
+
+    </section>
+
+
+    <!-- LISTE DES PROJETS -->
+
+    <section class="projects-section">
+
+        <h2>Projets disponibles</h2>
+
+        <div class="projects-container">
+
+            <!-- PROJET 3 -->
+
+            <div class="project-card">
+
+                <img src="https://i.postimg.cc/SRf9XKHb/Cheap-Price-173f-Diesel-Engine-Agricultural-Machinery-Agriculture-Farm-Crawler-Walking-Tractor-Mini.webp" alt="Motoculteurs agricoles">
+
+                <div class="project-info">
+
+                    <h3>Acquisition des motoculteurs</h3>
+
+                    <p>Objectif : 2 000 000 FCFA</p>
+
+                    <p>Montant collecté : 1 500 000 FCFA</p>
+
+                    <div class="progress-bar">
+                        <div class="progress" style="width: 75%;"></div>
+                    </div>
+
+                    <p>Financement : 75 %</p>
+
+                    <a href="#projet-3">
+                        Voir le projet
+                    </a>
+
+                </div>
+
+            </div>
+
+            <!-- PROJET 4 -->
+
+<div class="project-card">
+
+    <img src="https://i.postimg.cc/CLL1SJM5/motopompe-essence-prix-en-fcfa-4-pouces-7-5-hp-ingco-gwp412-100-mm-3.jpg" alt="Motopompes agricoles">
+
+    <div class="project-info">
+
+        <h3>Acquisition des motopompes agricoles</h3>
+
+        <p>Objectif : 1 500 000 FCFA</p>
+
+        <p>Montant collecté : 750 000 FCFA</p>
+
+        <div class="progress-bar">
+            <div class="progress" style="width: 50%;"></div>
+        </div>
+
+        <p>Financement : 50 %</p>
+
+        <a href="#projet-4">
+            Voir le projet
+        </a>
+
+    </div>
+
+</div>
+
+            <!-- PROJET 5 -->
+
+<div class="project-card">
+
+    <img src="https://i.postimg.cc/ZqYdpz6p/remorque-agricole-0.jpg" alt="Remorques agricoles">
+
+    <div class="project-info">
+
+        <h3>Acquisition des remorques agricoles</h3>
+
+        <p>Objectif : 3 000 000 FCFA</p>
+
+        <p>Montant collecté : 1 200 000 FCFA</p>
+
+        <div class="progress-bar">
+            <div class="progress" style="width: 40%;"></div>
+        </div>
+
+        <p>Financement : 40 %</p>
+
+        <a href="#projet-5">
+            Voir le projet
+        </a>
+
+    </div>
+
+</div>
+
+            <!-- PROJET 1 -->
+
+            <div class="project-card">
+
+                <img src="https://i.postimg.cc/15FG0CSJ/140-2.jpg" alt="Tracteurs agricoles">
+
+                <div class="project-info">
+
+                    <h3>Acquisition des tracteurs agricoles</h3>
+
+                    <p>Objectif : 5 000 000 FCFA</p>
+
+                    <p>Montant collecté : 2 500 000 FCFA</p>
+
+                    <div class="progress-bar">
+                        <div class="progress" style="width: 50%;"></div>
+                    </div>
+
+                    <p>Financement : 50 %</p>
+
+                    <a href="#projet-1">
+                        Voir le projet
+                    </a>
+
+                </div>
+
+            </div>
+
+            <!-- PROJET 2 -->
+
+            <div class="project-card">
+
+                <img src="https://i.postimg.cc/8CYmDjVP/51ca2544-6-tout-savoir-sur-les-moissonneuses-de-demain-itw-d-aurelien-pichard-new-holland-1000x562.jpg" alt="Moissonneuses agricoles">
+
+                <div class="project-info">
+
+                    <h3>Acquisition des moissonneuses</h3>
+
+                    <p>Objectif : 8 000 000 FCFA</p>
+
+                    <p>Montant collecté : 3 200 000 FCFA</p>
+
+                    <div class="progress-bar">
+                        <div class="progress" style="width: 40%;"></div>
+                    </div>
+
+                    <p>Financement : 40 %</p>
+
+                    <a href="#projet-2">
+                        Voir le projet
+                    </a>
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </section>
+
+
+    </main>
+
+    <!-- DÉTAILS DU PROJET 1 -->
+    <main class="detail" id="projet-1" hidden>
+        <p class="retour"><a href="#projets">← Retour aux projets</a></p>
+        <section class="project-details">
+
+            <div class="project-image">
+
+                <img src="https://i.postimg.cc/15FG0CSJ/140-2.jpg" alt="Tracteurs agricoles">
+
+            </div>
+
+
+            <div class="project-description">
+
+                <h1>Acquisition des tracteurs agricoles</h1>
+
+                <p>
+                    Ce projet vise à financer l'acquisition
+                    des tracteurs agricoles destinés à être loués aux agriculteurs afin de faciliter leurs travaux agricoles et de générer des revenus.
+                </p>
+                
+             <div class="info">
+
+                <h2>Informations financières</h2>
+
+                <p>Coût total : 5 000 000 FCFA</p>
+
+                <p>Montant collecté : 2 500 000 FCFA</p>
+
+                <p>Montant restant : 2 500 000 FCFA</p>
+
+                <div class="progress-bar">
+                    <div class="progress" style="width: 50%;"></div>
+                </div>
+
+                <p><strong>Financement : </strong> 50 %</p>
+                <p><strong>Rendement estimé : </strong> 2% par jour</p>
+                <p><strong>Durée : </strong> 3 mois</p>
+
+                <div class="simu" data-taux="2" data-mois="3" data-min="10000">
+                <h3>🧮 Simulateur de gains</h3>
+                <p class="simu-sous">Calculez ce que pourrait rapporter votre investissement (2 % par jour pendant 3 mois, soit 90 jours).</p>
+                <label for="simu-p1-champ">Montant à investir (FCFA) · minimum 10 000</label>
+                <input type="number" inputmode="numeric" min="10000" step="1000" value="10000" id="simu-p1-champ">
+                <div class="simu-chips">
+                    <button type="button" class="simu-chip" data-m="10000">10 000</button>
+                    <button type="button" class="simu-chip" data-m="20000">20 000</button>
+                    <button type="button" class="simu-chip" data-m="50000">50 000</button>
+                    <button type="button" class="simu-chip" data-m="100000">100 000</button>
+                    </div>
+                <p class="simu-min" hidden></p>
+                <div class="simu-res">
+                    <div><span>Gain par jour</span><strong class="simu-jour"></strong></div>
+                    <div><span>Gains sur 90 jours</span><strong class="simu-gain"></strong></div>
+                    <div><span>Capital + gains à la fin</span><strong class="simu-fin"></strong></div>
+                </div>
+                <p class="simu-note">Estimation indicative : le premier gain arrive le lendemain de l'investissement.</p>
+            </div>
+
+            <a href="#participer-1" class="invest-button">Participer au financement</a>
+             </div>
+
+            </div>
+
+        </section>
+    </main>
+
+    <!-- DÉTAILS DU PROJET 2 -->
+    <main class="detail" id="projet-2" hidden>
+        <p class="retour"><a href="#projets">← Retour aux projets</a></p>
+        <section class="project-details">
+
+        <div class="project-image">
+            <img src="https://i.postimg.cc/8CYmDjVP/51ca2544-6-tout-savoir-sur-les-moissonneuses-de-demain-itw-d-aurelien-pichard-new-holland-1000x562.jpg" alt="Moissonneuses agricoles">
+        </div>
+
+
+        <div class="project-description">
+
+            <h1>Acquisition des moissonneuses agricoles</h1>
+
+            <p>
+                Ce projet vise à financer l'acquisition des
+                moissonneuses agricoles destinées à être louées aux
+                agriculteurs afin de faciliter leurs travaux de récolte
+                et de générer des revenus grâce à leur location.
+            </p>
+
+
+            <!-- INFORMATIONS FINANCIERES -->
+            <div class="financial-info">
+
+                <h2>Informations financières</h2>
+
+                <p>
+                    <strong>Coût total du projet :</strong>
+                    8 000 000 FCFA
+                </p>
+
+                <p>
+                    <strong>Montant collecté :</strong>
+                    3 200 000 FCFA
+                </p>
+
+                <p>
+                    <strong>Montant restant :</strong>
+                    4 800 000 FCFA
+                </p>
+
+
+                <!-- BARRE DE PROGRESSION -->
+                <div class="progress-bar">
+                    <div class="progress" style="width: 40%;"></div>
+                </div>
+
+                <p><strong>Financement : 40 %</strong></p>
+                <p><strong>Rendement estimé :</strong> 2% par jour</p>
+                <p><strong>Durée : 5 mois</strong></p>
+
+            </div>
+
+
+            <div class="simu" data-taux="2" data-mois="5" data-min="10000">
+                <h3>🧮 Simulateur de gains</h3>
+                <p class="simu-sous">Calculez ce que pourrait rapporter votre investissement (2 % par jour pendant 5 mois, soit 150 jours).</p>
+                <label for="simu-p2-champ">Montant à investir (FCFA) · minimum 10 000</label>
+                <input type="number" inputmode="numeric" min="10000" step="1000" value="10000" id="simu-p2-champ">
+                <div class="simu-chips">
+                    <button type="button" class="simu-chip" data-m="10000">10 000</button>
+                    <button type="button" class="simu-chip" data-m="20000">20 000</button>
+                    <button type="button" class="simu-chip" data-m="50000">50 000</button>
+                    <button type="button" class="simu-chip" data-m="100000">100 000</button>
+                    </div>
+                <p class="simu-min" hidden></p>
+                <div class="simu-res">
+                    <div><span>Gain par jour</span><strong class="simu-jour"></strong></div>
+                    <div><span>Gains sur 150 jours</span><strong class="simu-gain"></strong></div>
+                    <div><span>Capital + gains à la fin</span><strong class="simu-fin"></strong></div>
+                </div>
+                <p class="simu-note">Estimation indicative : le premier gain arrive le lendemain de l'investissement.</p>
+            </div>
+
+            <a href="#participer-2" class="invest-button">Participer au financement</a>
+
+        </div>
+
+    </section>
+    </main>
+
+    <!-- DÉTAILS DU PROJET 3 -->
+    <main class="detail" id="projet-3" hidden>
+        <p class="retour"><a href="#projets">← Retour aux projets</a></p>
+        <section class="project-details">
+
+
+        <div class="project-image">
+
+            <img src="https://i.postimg.cc/SRf9XKHb/Cheap-Price-173f-Diesel-Engine-Agricultural-Machinery-Agriculture-Farm-Crawler-Walking-Tractor-Mini.webp" alt="Motoculteurs agricoles">
+
+        </div>
+
+
+
+        <div class="project-description">
+
+            <h1>Acquisition des motoculteurs agricoles</h1>
+
+            <p>
+                Ce projet vise à financer l'acquisition des
+                motoculteurs agricoles destinés à être loués aux
+                agriculteurs afin de faciliter la préparation
+                des sols et les travaux de culture.
+            </p>
+
+
+
+            <!-- INFORMATIONS FINANCIERES -->
+
+            <div class="financial-info">
+
+                <h2>Informations financières</h2>
+
+                <p>
+                    <strong>Coût total du projet :</strong>
+                    2 000 000 FCFA
+                </p>
+
+                <p>
+                    <strong>Montant collecté :</strong>
+                    1 500 000 FCFA
+                </p>
+
+                <p>
+                    <strong>Montant restant :</strong>
+                    500 000 FCFA
+                </p>
+
+
+
+                <!-- BARRE DE PROGRESSION -->
+
+                <div class="progress-bar">
+
+                    <div class="progress" style="width: 75%;"></div>
+
+                </div>
+
+                <p><strong>Financement : 75 %</strong></p>
+                <p><strong>Rendement estimé : 2% par jour</strong></p>
+                <p><strong>Durée : 1 mois</strong></p>
+
+            </div>
+
+
+
+            <!-- BOUTON DE FINANCEMENT -->
+
+            <div class="simu" data-taux="2" data-mois="1" data-min="5000">
+                <h3>🧮 Simulateur de gains</h3>
+                <p class="simu-sous">Calculez ce que pourrait rapporter votre investissement (2 % par jour pendant 1 mois, soit 30 jours).</p>
+                <label for="simu-p3-champ">Montant à investir (FCFA) · minimum 5 000</label>
+                <input type="number" inputmode="numeric" min="5000" step="1000" value="5000" id="simu-p3-champ">
+                <div class="simu-chips">
+                    <button type="button" class="simu-chip" data-m="5000">5 000</button>
+                    <button type="button" class="simu-chip" data-m="10000">10 000</button>
+                    <button type="button" class="simu-chip" data-m="20000">20 000</button>
+                    <button type="button" class="simu-chip" data-m="50000">50 000</button>
+                    </div>
+                <p class="simu-min" hidden></p>
+                <div class="simu-res">
+                    <div><span>Gain par jour</span><strong class="simu-jour"></strong></div>
+                    <div><span>Gains sur 30 jours</span><strong class="simu-gain"></strong></div>
+                    <div><span>Capital + gains à la fin</span><strong class="simu-fin"></strong></div>
+                </div>
+                <p class="simu-note">Estimation indicative : le premier gain arrive le lendemain de l'investissement.</p>
+            </div>
+
+            <a href="#participer-3" class="invest-button">Participer au financement</a>
+
+        </div>
+
+    </section>
+    </main>
+
+    <!-- DÉTAILS DU PROJET 4 -->
+    <main class="detail" id="projet-4" hidden>
+        <p class="retour"><a href="#projets">← Retour aux projets</a></p>
+        <section class="project-details">
+
+    <div class="project-image">
+
+        <img src="https://i.postimg.cc/6p88b6J7/motopompe-essence-prix-en-fcfa-4-pouces-7-5-hp-ingco-gwp412-100-mm-3.jpg" alt="Motopompes agricoles">
+
+    </div>
+
+
+    <div class="project-description">
+
+        <h1>Acquisition des motopompes agricoles</h1>
+
+        <p>
+            Ce projet vise à financer l'acquisition des
+            motopompes agricoles destinées à être louées aux
+            agriculteurs afin de faciliter l'irrigation de leurs
+            cultures et l'approvisionnement en eau de leurs champs.
+        </p>
+
+
+        <!-- INFORMATIONS FINANCIERES -->
+
+        <div class="financial-info">
+
+            <h2>Informations financières</h2>
+
+            <p>
+                <strong>Coût total du projet :</strong>
+                1 500 000 FCFA
+            </p>
+
+            <p>
+                <strong>Montant collecté :</strong>
+                750 000 FCFA
+            </p>
+
+            <p>
+                <strong>Montant restant :</strong>
+                750 000 FCFA
+            </p>
+
+
+            <!-- BARRE DE PROGRESSION -->
+
+            <div class="progress-bar">
+
+                <div class="progress" style="width: 50%;"></div>
+
+            </div>
+
+            <p><strong>Financement : 50 %</strong></p>
+            <p><strong>Rendement estimé : 2% par jour</strong></p>
+            <p><strong>Durée : 1 mois</strong></p>
+        </div>
+
+
+        <div class="simu" data-taux="2" data-mois="1" data-min="5000">
+                <h3>🧮 Simulateur de gains</h3>
+                <p class="simu-sous">Calculez ce que pourrait rapporter votre investissement (2 % par jour pendant 1 mois, soit 30 jours).</p>
+                <label for="simu-p4-champ">Montant à investir (FCFA) · minimum 5 000</label>
+                <input type="number" inputmode="numeric" min="5000" step="1000" value="5000" id="simu-p4-champ">
+                <div class="simu-chips">
+                    <button type="button" class="simu-chip" data-m="5000">5 000</button>
+                    <button type="button" class="simu-chip" data-m="10000">10 000</button>
+                    <button type="button" class="simu-chip" data-m="20000">20 000</button>
+                    <button type="button" class="simu-chip" data-m="50000">50 000</button>
+                    </div>
+                <p class="simu-min" hidden></p>
+                <div class="simu-res">
+                    <div><span>Gain par jour</span><strong class="simu-jour"></strong></div>
+                    <div><span>Gains sur 30 jours</span><strong class="simu-gain"></strong></div>
+                    <div><span>Capital + gains à la fin</span><strong class="simu-fin"></strong></div>
+                </div>
+                <p class="simu-note">Estimation indicative : le premier gain arrive le lendemain de l'investissement.</p>
+            </div>
+
+            <a href="#participer-4" class="invest-button">Participer au financement</a>
+
+    </div>
+
+</section>
+    </main>
+
+    <!-- DÉTAILS DU PROJET 5 -->
+    <main class="detail" id="projet-5" hidden>
+        <p class="retour"><a href="#projets">← Retour aux projets</a></p>
+        <section class="project-details">
+
+    <div class="project-image">
+
+        <img src="https://i.postimg.cc/43XrNyfY/remorque-agricole-0.jpg" alt="Remorques agricoles">
+
+    </div>
+
+
+    <div class="project-description">
+
+        <h1>Acquisition des remorques agricoles</h1>
+
+        <p>
+            Ce projet vise à financer l'acquisition des
+            remorques agricoles destinées à être louées aux
+            agriculteurs afin de faciliter le transport
+            des récoltes, des engrais et des équipements agricoles.
+        </p>
+
+
+        <!-- INFORMATIONS FINANCIERES -->
+
+        <div class="financial-info">
+
+            <h2>Informations financières</h2>
+
+            <p>
+                <strong>Coût total du projet :</strong>
+                3 000 000 FCFA
+            </p>
+
+            <p>
+                <strong>Montant collecté :</strong>
+                1 200 000 FCFA
+            </p>
+
+            <p>
+                <strong>Montant restant :</strong>
+                1 800 000 FCFA
+            </p>
+
+
+            <!-- BARRE DE PROGRESSION -->
+
+            <div class="progress-bar">
+
+                <div class="progress" style="width: 40%;"></div>
+
+            </div>
+
+            <p><strong>Financement : 40 %</strong></p>
+            <p><strong>Rendement estimé : 2% par jour</strong></p>
+            <p><strong>Durée : 2 mois </strong></p>
+
+        </div>
+
+
+        <div class="simu" data-taux="2" data-mois="2" data-min="10000">
+                <h3>🧮 Simulateur de gains</h3>
+                <p class="simu-sous">Calculez ce que pourrait rapporter votre investissement (2 % par jour pendant 2 mois, soit 60 jours).</p>
+                <label for="simu-p5-champ">Montant à investir (FCFA) · minimum 10 000</label>
+                <input type="number" inputmode="numeric" min="10000" step="1000" value="10000" id="simu-p5-champ">
+                <div class="simu-chips">
+                    <button type="button" class="simu-chip" data-m="10000">10 000</button>
+                    <button type="button" class="simu-chip" data-m="20000">20 000</button>
+                    <button type="button" class="simu-chip" data-m="50000">50 000</button>
+                    <button type="button" class="simu-chip" data-m="100000">100 000</button>
+                    </div>
+                <p class="simu-min" hidden></p>
+                <div class="simu-res">
+                    <div><span>Gain par jour</span><strong class="simu-jour"></strong></div>
+                    <div><span>Gains sur 60 jours</span><strong class="simu-gain"></strong></div>
+                    <div><span>Capital + gains à la fin</span><strong class="simu-fin"></strong></div>
+                </div>
+                <p class="simu-note">Estimation indicative : le premier gain arrive le lendemain de l'investissement.</p>
+            </div>
+
+            <a href="#participer-5" class="invest-button">Participer au financement</a>
+
+    </div>
+
+</section>
+    </main>
+
+<main class="detail" id="participer" hidden><div class="page-wrap">
+    <div class="intro">
+      <div class="eyebrow">Espace investissement</div>
+      <h1>Participer au financement</h1>
+      <p>Sélectionnez votre réseau Mobile Money, renseignez votre numéro de téléphone et indiquez le montant que vous souhaitez investir.</p>
+    </div>
+
+    <div class="layout">
+      <section class="card project-card" aria-labelledby="projectTitle">
+        <img id="projectImage" class="project-image" src="tracteur.jpg" alt="Matériel agricole du projet">
+        <span class="project-tag">Projet sélectionné</span>
+        <h2 id="projectTitle">Acquisition d'un tracteur agricole</h2>
+        <p id="projectDescription" class="description">Projet de financement d'un tracteur destiné à être proposé à la location aux agriculteurs.</p>
+        <div class="project-stat"><span>Coût total du projet</span><strong id="projectCost">5 000 000 FCFA</strong></div>
+        <div class="project-stat"><span>Montant déjà collecté</span><strong id="projectCollected">2 500 000 FCFA</strong></div>
+        <div class="project-stat"><span>Montant restant à financer</span><strong id="projectRemaining">2 500 000 FCFA</strong></div>
+        <div class="project-stat"><span>Durée du projet</span><strong id="projectDuration">3 mois</strong></div>
+      </section>
+
+      <section class="card form-card">
+        <h2>Vos informations</h2>
+        <p class="form-subtitle">Les champs marqués d'un astérisque sont obligatoires.</p>
+
+        <form id="investmentForm" novalidate>
+          <div class="field">
+            <label for="network">Réseau de paiement *</label>
+            <select id="network" name="network" required>
+              <option value="">Sélectionnez votre réseau</option>
+              <option value="MTN Mobile Money">MTN Mobile Money</option>
+              <option value="Orange Money">Orange Money</option>
+            </select>
+          </div>
+
+          <div class="field">
+            <label for="phoneCountry">Pays *</label>
+            <div class="phone-row">
+              <select id="phoneCountry" name="phoneCountry" aria-label="Choisir le pays" required></select>
+              <input id="phone" name="phone" type="tel" inputmode="tel"
+                     autocomplete="tel-national" placeholder="Votre numéro" required>
+            </div>
+            <small class="input-hint">Choisissez le pays, puis saisissez le numéro associé au compte Mobile Money.</small>
+          </div>
+
+          <div class="field">
+            <label for="amount">Montant à investir (FCFA) *</label>
+            <input id="amount" name="amount" type="number" min="5000" step="1000"
+                   inputmode="numeric" placeholder="Ex. : 25 000" required>
+            <div class="amount-presets">
+              <button type="button" data-amount="5000">5 000</button>
+              <button type="button" data-amount="10000">10 000</button>
+              <button type="button" data-amount="25000">25 000</button>
+              <button type="button" data-amount="50000">50 000</button>
+            </div>
+          </div>
+
+          <div class="summary">
+            <div class="summary-title">Récapitulatif</div>
+            <div class="summary-line"><span>Projet</span><strong id="summaryProject">Tracteur agricole</strong></div>
+            <div class="summary-line"><span>Réseau</span><strong id="summaryNetwork">Non sélectionné</strong></div>
+            <div class="summary-line"><span>Montant saisi</span><strong id="summaryAmount">0 FCFA</strong></div>
+          </div>
+
+
+          <button class="submit-btn" type="submit">Continuer</button>
+          <div id="formMessage" class="form-message" role="status" aria-live="polite"></div>
+        </form>
+      </section>
+    </div>
+  </div></main>
+
+    <!-- INSCRIPTION -->
+    <section class="auth" id="inscription" hidden>
+        <form class="box" id="form-inscription">
+            <h2>Créer un compte</h2>
+            <label for="r-email">Adresse e-mail</label>
+            <input id="r-email" type="email" placeholder="exemple@gmail.com" autocomplete="email" required>
+            <label for="r-nom">Nom d'utilisateur</label>
+            <input id="r-nom" type="text" minlength="3" maxlength="30" required>
+            <label for="r-mdp">Mot de passe (6 caractères minimum)</label>
+            <input id="r-mdp" type="password" minlength="6" autocomplete="new-password" required>
+            <button type="submit">Créer mon compte</button>
+            <p class="error" role="alert"></p>
+            <p>Déjà inscrit ? <a href="#connexion">Se connecter</a></p>
+        </form>
+    </section>
+
+    <!-- CONNEXION -->
+    <section class="auth" id="connexion" hidden>
+        <form class="box" id="form-connexion">
+            <h2>Connexion</h2>
+            <label for="c-email">Adresse e-mail</label>
+            <input id="c-email" type="email" autocomplete="email" required>
+            <label for="c-mdp">Mot de passe</label>
+            <input id="c-mdp" type="password" autocomplete="current-password" required>
+            <button type="submit">Se connecter</button>
+            <p class="error" role="alert"></p>
+            <p>Pas de compte ? <a href="#inscription">Créer un compte</a></p>
+        </form>
+    </section>
+
+    <!-- PROFIL UTILISATEUR -->
+    <section class="profile" id="espace" hidden>
+        <div class="pf-wrap">
+
+            <div class="pf-head">
+                <div class="pf-avatar" id="pf-avatar"></div>
+                <div class="pf-id">
+                    <h2>Bonjour, <span id="u-nom"></span> 👋</h2>
+                    <p>✉️ <span id="u-email"></span></p>
+                    <p><span class="pf-badge" id="pf-role"></span>Membre depuis <span id="pf-since"></span></p>
+                </div>
+            </div>
+
+            <div class="pf-stats">
+                <div class="pf-stat"><strong id="st-total">0 FCFA</strong><span>Total investi</span></div>
+                <div class="pf-stat"><strong id="st-projets">0</strong><span>Projets soutenus</span></div>
+                <div class="pf-stat"><strong id="st-locations">0</strong><span>Locations</span></div>
+                <div class="pf-stat"><strong id="st-profil">0 %</strong><span>Profil complété</span></div>
+            </div>
+
+            <div class="pf-lien" id="pf-lien">
+                <a href="#mes-projets" class="invest-button" data-onglet-lien="investissements">🌱 Voir mes investissements</a>
+                <a href="#mes-projets" class="invest-button" data-onglet-lien="locations">🚜 Voir mes locations</a>
+                <a href="#historique" class="invest-button">📜 Historique de mon compte</a>
+            </div>
+
+            <div class="pf-card">
+                <h3>🌱 Mes investissements</h3>
+                <ul class="pf-list" id="pf-invest" hidden></ul>
+                <div class="pf-empty" id="pf-invest-vide">
+                    <p>Vous n'avez pas encore investi. Découvrez les équipements agricoles à financer et choisissez votre premier projet.</p>
+                    <a href="#projets" class="invest-button">Voir les projets</a>
+                </div>
+            </div>
+
+            <div class="pf-card">
+                <h3>🚜 Mes locations</h3>
+                <div class="pf-empty">
+                    <p>Aucune location pour le moment. Trouvez des machines et des équipements agricoles à louer.</p>
+                    <a href="#louer" class="invest-button">Découvrir les équipements</a>
+                </div>
+            </div>
+
+            <form class="pf-card" id="form-profil">
+                <h3>👤 Informations personnelles</h3>
+                <label for="p-nom">Nom d'utilisateur</label>
+                <input id="p-nom" type="text" minlength="3" maxlength="30" required>
+                <label for="p-email">Adresse e-mail</label>
+                <input id="p-email" type="email" readonly>
+                <div class="pf-grid">
+                    <div>
+                        <label for="p-tel">Téléphone</label>
+                        <input id="p-tel" type="tel" maxlength="20" placeholder="+229 ...">
+                    </div>
+                    <div>
+                        <label for="p-ville">Ville / Pays</label>
+                        <input id="p-ville" type="text" maxlength="60" placeholder="Ex : Cotonou, Bénin">
+                    </div>
+                </div>
+                <label for="p-role">Je suis</label>
+                <select id="p-role">
+                    <option value="investisseur">💰 Investisseur</option>
+                    <option value="agriculteur">🌾 Agriculteur</option>
+                    <option value="les-deux">🤝 Investisseur et agriculteur</option>
+                </select>
+                <button type="submit" class="pf-btn">Enregistrer les modifications</button>
+                <p class="pf-msg" role="alert"></p>
+            </form>
+
+            <form class="pf-card" id="form-mdp">
+                <h3>🔒 Sécurité</h3>
+                <label for="m-ancien">Mot de passe actuel</label>
+                <input id="m-ancien" type="password" autocomplete="current-password" required>
+                <label for="m-nouveau">Nouveau mot de passe (6 caractères minimum)</label>
+                <input id="m-nouveau" type="password" minlength="6" autocomplete="new-password" required>
+                <button type="submit" class="pf-btn out">Changer le mot de passe</button>
+                <p class="pf-msg" role="alert"></p>
+            </form>
+
+            <div class="pf-card">
+                <h3>⚙️ Mon compte</h3>
+                <div class="pf-actions">
+                    <button type="button" class="pf-btn out" id="deconnexion">Se déconnecter</button>
+                    <button type="button" class="pf-btn danger" id="suppression">Supprimer mon compte</button>
+                </div>
+            </div>
+
+        </div>
+    </section>
+
+    <!-- MES INVESTISSEMENTS ET LOCATIONS -->
+    <section class="profile" id="mes-projets" hidden>
+        <div class="pf-wrap">
+            <div class="pf-nav">
+                <a href="#espace" class="pf-back">← Retour à mon profil</a>
+                <a href="#historique" class="pf-back">📜 Historique du compte</a>
+            </div>
+
+            <div class="pf-card">
+                <h3>📂 Mes investissements et mes locations</h3>
+                <div class="mp-tabs" style="margin-bottom:0">
+                    <button type="button" class="mp-tab on" data-onglet="investissements" id="mp-tab-inv">Investissements</button>
+                    <button type="button" class="mp-tab" data-onglet="locations" id="mp-tab-loc">Locations</button>
+                </div>
+            </div>
+
+            <!-- Onglet investissements -->
+            <div class="iv-panel" id="iv-investissements">
+
+                <div class="iv-vide" id="iv-vide" hidden>
+                    <p>Vous n'avez pas encore investi. Choisissez un projet et vos gains commenceront dès le lendemain de votre investissement.</p>
+                    <a href="#projets" class="invest-button">Voir les projets</a>
+                </div>
+
+                <div class="iv-panel" id="iv-contenu">
+                    <section class="iv-hero">
+                        <p class="iv-titre-hero">Mon argent dans AGRIVEST</p>
+                        <p class="iv-total" id="iv-total"></p>
+                        <span class="iv-gain" id="iv-gain"></span>
+                        <span class="iv-gain clair" id="iv-gain-jour"></span>
+                    </section>
+
+                    <p class="iv-regle">
+                        <strong>Comment ça marche :</strong> dès le lendemain de votre investissement, vous gagnez chaque jour le pourcentage
+                        indiqué sur le projet (par exemple 2 % de votre mise par jour). Les gains s'arrêtent à la fin de la durée du projet,
+                        et vous pouvez alors ajouter vos gains à votre capital.
+                    </p>
+
+                    <div class="pf-card">
+                        <h3>Évolution de mon investissement</h3>
+                        <p class="iv-sous">Capital investi + gains accumulés, jour après jour.</p>
+                        <div class="iv-periodes" role="group" aria-label="Période affichée">
+                            <button class="iv-chip" type="button" data-n="9999" aria-pressed="true">Depuis le début</button>
+                            <button class="iv-chip" type="button" data-n="30" aria-pressed="false">30 jours</button>
+                            <button class="iv-chip" type="button" data-n="7" aria-pressed="false">7 jours</button>
+                        </div>
+                        <div class="iv-lecture" aria-live="polite" id="iv-lecture"></div>
+                        <svg class="iv-courbe" id="iv-courbe" viewBox="0 0 600 230" role="img" aria-label="Courbe de la valeur de mes investissements" tabindex="0"></svg>
+                        <p class="iv-aide">Touchez la courbe (ou utilisez les flèches du clavier) pour voir chaque jour. Les points jaunes marquent un nouvel investissement.</p>
+                    </div>
+
+                    <section class="iv-chiffres">
+                        <div class="iv-chiffre"><span>Capital investi</span><strong id="ivk-capital"></strong><small id="ivk-capital-s"></small></div>
+                        <div class="iv-chiffre"><span>Gains accumulés</span><strong id="ivk-gains"></strong><small id="ivk-gains-s"></small></div>
+                        <div class="iv-chiffre"><span>Gain par jour</span><strong id="ivk-jour"></strong><small id="ivk-jour-s"></small></div>
+                        <div class="iv-chiffre"><span>À ajouter à mon capital</span><strong id="ivk-retrait"></strong><small id="ivk-retrait-s"></small></div>
+                    </section>
+
+                    <h3 class="iv-h2">Mes projets</h3>
+                    <div class="iv-filtres" id="iv-filtres" role="group" aria-label="Filtrer les projets"></div>
+                    <div class="iv-liste" id="iv-liste"></div>
+                </div>
+            </div>
+
+            <!-- Onglet locations -->
+            <div class="iv-panel" id="iv-locations" hidden>
+                <div class="pf-card">
+                    <div class="mp-chips">
+                        <button type="button" class="mp-chip on" data-filtre="tous">Tous</button>
+                        <button type="button" class="mp-chip" data-filtre="en cours">En cours</button>
+                        <button type="button" class="mp-chip" data-filtre="terminé">Terminés</button>
+                    </div>
+                    <div id="mp-liste"></div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- HISTORIQUE DU COMPTE -->
+    <section class="profile" id="historique" hidden>
+        <div class="pf-wrap">
+            <div class="pf-nav">
+                <a href="#espace" class="pf-back">← Retour à mon profil</a>
+                <a href="#mes-projets" class="pf-back">📂 Mes investissements</a>
+            </div>
+            <div class="pf-card">
+                <h3>📜 Historique de mon compte</h3>
+                <p class="iv-sous">Tous les mouvements : investissements, gains, locations.</p>
+                <div class="iv-filtres" id="hi-filtres" role="group" aria-label="Filtrer l'historique"></div>
+                <div id="hi-liste"></div>
+            </div>
+        </div>
+    </section>
+
+    <!-- LOUER DU MATÉRIEL -->
+    <main class="lm-page" id="louer" hidden>
+        <div class="lm-wrap">
+            <section class="lm-intro">
+                <h1>Louer du matériel agricole</h1>
+                <p>Des équipements légers et faciles à transporter, à louer à la journée pour vos travaux dans les champs.</p>
+                <div class="lm-points">
+                    <span>🚚 Faciles à transporter</span>
+                    <span>📅 Location à la journée</span>
+                    <span>💰 Prix abordables</span>
+                </div>
+            </section>
+            <div class="lm-filtres" id="lm-filtres" role="group" aria-label="Filtrer le matériel"></div>
+            <div class="lm-grille" id="lm-grille"></div>
+        </div>
+    </main>
+
+    <dialog id="lm-dlg" aria-labelledby="lm-dlg-titre">
+        <div class="lm-dlg" id="lm-dlg-contenu"></div>
+    </dialog>
+
+    <div class="toast" id="toast" role="status" hidden></div>
+
+    <!-- PIED DE PAGE -->
+
+    <footer>
+        <p>© 2025 AGRIVEST. Tous droits réservés.</p>
+    </footer>
+
+<script>
+// Démonstration : les comptes sont enregistrés uniquement dans ce navigateur.
+const memoire = {};
+function lire(cle, defaut) {
+    try { return JSON.parse(localStorage.getItem(cle)) ?? defaut; }
+    catch (e) { return memoire[cle] ?? defaut; }
+}
+function ecrire(cle, valeur) {
+    memoire[cle] = valeur;
+    try { localStorage.setItem(cle, JSON.stringify(valeur)); } catch (e) {}
+}
+async function hacher(texte) {
+    if (!(window.crypto && crypto.subtle)) return btoa(unescape(encodeURIComponent(texte)));
+    const octets = await crypto.subtle.digest("SHA-256", new TextEncoder().encode(texte));
+    return Array.from(new Uint8Array(octets), o => o.toString(16).padStart(2, "0")).join("");
+}
+const $ = id => document.getElementById(id);
+const utilisateur = () => lire("agrivest_comptes", []).find(c => c.email === lire("agrivest_session", null));
+
+function afficher() {
+    let page = location.hash.slice(1);
+    const paymentMatch = page.match(/^participer-([1-5])$/);
+    if (paymentMatch) window.agrivestPaymentProject = Number(paymentMatch[1]);
+    if (paymentMatch) page = "participer";
+    if (!["investissement", "projets", "projet-1", "projet-2", "projet-3", "projet-4", "projet-5", "participer", "inscription", "connexion", "espace", "mes-projets", "historique", "louer"].includes(page)) page = "accueil";
+    const u = utilisateur();
+    if (u && (page === "connexion" || page === "inscription")) page = "espace";
+    if (!u && (page === "espace" || page === "mes-projets" || page === "historique")) page = "connexion";
+    ["accueil", "investissement", "projets", "projet-1", "projet-2", "projet-3", "projet-4", "projet-5", "participer", "inscription", "connexion", "espace", "mes-projets", "historique", "louer"].forEach(id => $(id).hidden = id !== page);
+    if (page === "participer") initialiserPageFinancement(window.agrivestPaymentProject || 1);
+    document.querySelector(".login").hidden = !!u;
+    const avatar = document.querySelector(".avatar");
+    avatar.hidden = !u;
+    if (u) {
+        avatar.textContent = Array.from(u.nom)[0].toUpperCase();
+        avatar.title = "Mon profil : " + u.nom;
+        avatar.setAttribute("aria-label", avatar.title);
+    }
+    document.querySelector(".register").hidden = !!u;
+    if (u && page === "espace") remplirProfil(u);
+    if (u && page === "mes-projets") rendreMesProjets();
+    if (u && page === "historique") rendreHistorique();
+    document.querySelectorAll(".error").forEach(p => p.textContent = "");
+    // Colorer en bleu le lien de la page actuelle
+    const rubrique = page === "projets" || page.startsWith("projet-") || page === "participer" ? "investissement" : page;
+    document.querySelectorAll(".nav-links a").forEach(a => {
+        const actif = a.getAttribute("href") === "#" + rubrique;
+        a.classList.toggle("active", actif);
+        if (actif) a.setAttribute("aria-current", "page");
+        else a.removeAttribute("aria-current");
+    });
+    if ($("lm-dlg").open) $("lm-dlg").close();
+    window.scrollTo(0, 0);
+}
+let minuteur;
+function notifier(message) {
+    $("toast").textContent = message;
+    $("toast").hidden = false;
+    clearTimeout(minuteur);
+    minuteur = setTimeout(() => $("toast").hidden = true, 4000);
+}
+function ouvrirSession(email) {
+    ecrire("agrivest_session", email);
+    location.hash = "espace";
+}
+$("form-inscription").addEventListener("submit", async e => {
+    e.preventDefault();
+    const f = e.target;
+    const email = $("r-email").value.trim().toLowerCase();
+    const nom = $("r-nom").value.trim();
+    const mdp = await hacher($("r-mdp").value);
+    const comptes = lire("agrivest_comptes", []);
+    const erreur = f.querySelector(".error");
+    if (nom.length < 3) return erreur.textContent = "Nom d'utilisateur trop court.";
+    if (comptes.some(c => c.email === email)) return erreur.textContent = "Un compte existe déjà avec cet e-mail.";
+    comptes.push({ email, nom, mdp, date: Date.now() });
+    ecrire("agrivest_comptes", comptes);
+    f.reset();
+    ouvrirSession(email);
+    notifier("✅ Compte créé avec succès. Bienvenue " + nom + " !");
+});
+$("form-connexion").addEventListener("submit", async e => {
+    e.preventDefault();
+    const f = e.target;
+    const email = $("c-email").value.trim().toLowerCase();
+    const mdp = await hacher($("c-mdp").value);
+    if (!lire("agrivest_comptes", []).some(c => c.email === email && c.mdp === mdp))
+        return f.querySelector(".error").textContent = "E-mail ou mot de passe incorrect.";
+    f.reset();
+    ouvrirSession(email);
+});
+$("deconnexion").addEventListener("click", () => {
+    ecrire("agrivest_session", null);
+    $("toast").hidden = true;
+    location.hash = "accueil";
+});
+
+const ROLES = { "investisseur": "💰 Investisseur", "agriculteur": "🌾 Agriculteur", "les-deux": "🤝 Investisseur & agriculteur" };
+function majCompte(modif) {
+    const comptes = lire("agrivest_comptes", []);
+    const i = comptes.findIndex(c => c.email === lire("agrivest_session", null));
+    if (i < 0) return;
+    Object.assign(comptes[i], modif);
+    ecrire("agrivest_comptes", comptes);
+}
+function remplirProfil(u) {
+    if (!u.date) { u.date = Date.now(); majCompte({ date: u.date }); }
+    const role = u.role || "investisseur";
+    $("u-nom").textContent = u.nom;
+    $("u-email").textContent = u.email;
+    $("pf-avatar").textContent = Array.from(u.nom)[0].toUpperCase();
+    $("pf-role").textContent = ROLES[role];
+    $("pf-since").textContent = new Date(u.date).toLocaleDateString("fr-FR", { month: "long", year: "numeric" });
+    $("p-nom").value = u.nom;
+    $("p-email").value = u.email;
+    $("p-tel").value = u.tel || "";
+    $("p-ville").value = u.ville || "";
+    $("p-role").value = role;
+    const invest = u.investissements || [];
+    const total = invest.reduce((t, i) => t + (Number(i.montant) || 0), 0);
+    $("st-total").textContent = total.toLocaleString("fr-FR") + " FCFA";
+    $("st-projets").textContent = invest.length;
+    $("st-locations").textContent = (u.locations || []).length;
+    const remplis = [u.nom, u.email, u.tel, u.ville, u.role].filter(Boolean).length;
+    $("st-profil").textContent = Math.round(remplis / 5 * 100) + " %";
+    $("pf-invest").hidden = !invest.length;
+    $("pf-invest-vide").hidden = !!invest.length;
+    $("pf-invest").innerHTML = "";
+    invest.forEach(i => {
+        const li = document.createElement("li");
+        const a = document.createElement("span"); a.textContent = (PROJETS_META[i.projetId] || {}).nom || i.projet || "Projet";
+        const b = document.createElement("strong"); b.textContent = Number(i.montant).toLocaleString("fr-FR") + " FCFA";
+        li.append(a, b);
+        $("pf-invest").appendChild(li);
+    });
+}
+$("form-profil").addEventListener("submit", e => {
+    e.preventDefault();
+    const nom = $("p-nom").value.trim();
+    const msg = e.target.querySelector(".pf-msg");
+    msg.style.color = "#b3261e";
+    if (nom.length < 3) return msg.textContent = "Nom d'utilisateur trop court.";
+    majCompte({ nom, tel: $("p-tel").value.trim(), ville: $("p-ville").value.trim(), role: $("p-role").value });
+    const u = utilisateur();
+    remplirProfil(u);
+    const avatar = document.querySelector(".avatar");
+    avatar.textContent = Array.from(u.nom)[0].toUpperCase();
+    avatar.title = "Mon profil : " + u.nom;
+    msg.textContent = "";
+    notifier("✅ Profil mis à jour.");
+});
+$("form-mdp").addEventListener("submit", async e => {
+    e.preventDefault();
+    const msg = e.target.querySelector(".pf-msg");
+    msg.style.color = "#b3261e";
+    const u = utilisateur();
+    if (await hacher($("m-ancien").value) !== u.mdp) return msg.textContent = "Mot de passe actuel incorrect.";
+    if ($("m-nouveau").value.length < 6) return msg.textContent = "Le nouveau mot de passe est trop court.";
+    majCompte({ mdp: await hacher($("m-nouveau").value) });
+    e.target.reset();
+    msg.textContent = "";
+    notifier("🔒 Mot de passe modifié.");
+});
+$("suppression").addEventListener("click", () => {
+    if (!confirm("Supprimer définitivement votre compte ? Cette action est irréversible.")) return;
+    const email = lire("agrivest_session", null);
+    ecrire("agrivest_comptes", lire("agrivest_comptes", []).filter(c => c.email !== email));
+    ecrire("agrivest_session", null);
+    location.hash = "accueil";
+    notifier("Votre compte a été supprimé.");
+});
+
+/* ============================================================
+   DONNÉES DES PROJETS (taux, durée, objectif : repris des pages projets)
+============================================================ */
+const PROJETS_META = {
+    "projet-1": { nom: "Acquisition des tracteurs agricoles", img: "https://i.postimg.cc/15FG0CSJ/140-2.jpg", taux: 2, mois: 3, objectif: 5000000, collecte: 2500000 },
+    "projet-2": { nom: "Acquisition des moissonneuses agricoles", img: "https://i.postimg.cc/8CYmDjVP/51ca2544-6-tout-savoir-sur-les-moissonneuses-de-demain-itw-d-aurelien-pichard-new-holland-1000x562.jpg", taux: 2, mois: 5, objectif: 8000000, collecte: 3200000 },
+    "projet-3": { nom: "Acquisition des motoculteurs agricoles", img: "https://i.postimg.cc/SRf9XKHb/Cheap-Price-173f-Diesel-Engine-Agricultural-Machinery-Agriculture-Farm-Crawler-Walking-Tractor-Mini.webp", taux: 2, mois: 1, objectif: 2000000, collecte: 1500000 },
+    "projet-4": { nom: "Acquisition des motopompes agricoles", img: "https://i.postimg.cc/CLL1SJM5/motopompe-essence-prix-en-fcfa-4-pouces-7-5-hp-ingco-gwp412-100-mm-3.jpg", taux: 2, mois: 1, objectif: 1500000, collecte: 750000 },
+    "projet-5": { nom: "Acquisition des remorques agricoles", img: "https://i.postimg.cc/ZqYdpz6p/remorque-agricole-0.jpg", taux: 2, mois: 2, objectif: 3000000, collecte: 1200000 }
+};
+
+const EMOJIS_PROJETS = { "projet-1": "🚜", "projet-2": "🌾", "projet-3": "🌱", "projet-4": "💧", "projet-5": "🛻" };
+
+/* ---------- outils ---------- */
+const MS_JOUR = 86400000;
+const auj0 = () => { const n = new Date(); return new Date(n.getFullYear(), n.getMonth(), n.getDate()); };
+const ajouterJours = (date, n) => new Date(date.getFullYear(), date.getMonth(), date.getDate() + n);
+const ecart = (a, b) => Math.round((b - a) / MS_JOUR);
+const parseJour = s => { if (!s) return null; const [y, m, j] = String(s).slice(0, 10).split("-").map(Number); return new Date(y, m - 1, j); };
+const isoJour = dt => dt.getFullYear() + "-" + String(dt.getMonth() + 1).padStart(2, "0") + "-" + String(dt.getDate()).padStart(2, "0");
+const versDate = x => /^\d{4}-\d{2}-\d{2}/.test(String(x)) ? parseJour(x) : new Date(x);
+const jour = dt => dt.toLocaleDateString("fr-FR", { day: "numeric", month: "long", year: "numeric" });
+const fcfa = n => Math.round(Number(n) || 0).toLocaleString("fr-FR") + " FCFA";
+const sum = (arr, f) => arr.reduce((t, x) => t + f(x), 0);
+function el(tag, cls, texte) {
+    const n = document.createElement(tag);
+    if (cls) n.className = cls;
+    if (texte !== undefined) n.textContent = texte;
+    return n;
+}
+function ligne(label, valeur) {
+    const r = el("div", "mp-row");
+    r.append(el("span", "", label), el("strong", "", valeur));
+    return r;
+}
+
+/* ============================================================
+   RÈGLES DE CALCUL
+   - le gain démarre le lendemain de l'investissement
+   - gain par jour = taux % de la mise (sans cumul des intérêts)
+   - les gains s'arrêtent à la fin de la durée du projet
+   - à la fin, le bouton « Retirer » ajoute les gains au capital
+============================================================ */
+let IV = [], AUJ = auj0(), JOURS = [];
+let mpOnglet = "investissements", mpFiltre = "tous", ivFiltre = "tous", ivPeriode = 9999, ivChoisi = 0;
+
+function chargerIV(u) {
+    AUJ = auj0();
+    IV = (u.investissements || []).map((inv, idx) => {
+        const m = PROJETS_META[inv.projetId] || { nom: inv.projet || "Projet", img: "", taux: 0, mois: 1, objectif: 1, collecte: 0 };
+        const date = parseJour(inv.date);
+        const duree = m.mois * 30;
+        const imgPage = document.querySelector("#" + inv.projetId + " img");
+        return { ...m, img: (imgPage && imgPage.getAttribute("src")) || m.img, idx, projetId: inv.projetId, montant: Number(inv.montant) || 0, date, duree, fin: date && ajouterJours(date, duree), transfere: parseJour(inv.transfere) };
+    }).filter(p => p.date);
+}
+const joursGagnes = (p, date) => Math.max(0, Math.min(p.duree, ecart(p.date, date)));
+const gainJour = p => Math.round(p.montant * p.taux / 100);
+const gainsDe = (p, date) => date >= p.date ? gainJour(p) * joursGagnes(p, date) : 0;
+const termine = p => ecart(p.date, AUJ) >= p.duree;
+const valeurA = date => sum(IV.filter(p => p.date <= date), p => p.montant + gainsDe(p, date));
+const gainsA = date => sum(IV, p => gainsDe(p, date));
+
+/* ---------- en-tête et chiffres clés ---------- */
+function rendreEntete() {
+    const enCours = IV.filter(p => !termine(p));
+    const prochaine = enCours.slice().sort((a, b) => a.fin - b.fin)[0];
+    const gainsAjoutes = sum(IV.filter(p => p.transfere), p => gainsDe(p, AUJ));
+    const capital = sum(IV, p => p.montant) + gainsAjoutes;
+    const gainsAttente = gainsA(AUJ) - gainsAjoutes;
+    const parJour = sum(enCours, gainJour);
+    const aAjouter = sum(IV.filter(p => termine(p) && !p.transfere), p => gainsDe(p, AUJ));
+
+    $("iv-total").innerHTML = "";
+    $("iv-total").append((capital + gainsAttente).toLocaleString("fr-FR") + " ");
+    $("iv-total").appendChild(el("small", "", "FCFA"));
+    $("iv-gain").textContent = "+ " + fcfa(gainsAttente) + " de gains";
+    $("iv-gain-jour").textContent = "+ " + fcfa(parJour) + " par jour en ce moment";
+    $("ivk-capital").textContent = fcfa(capital);
+    $("ivk-capital-s").textContent = gainsAjoutes ? "dont " + fcfa(gainsAjoutes) + " de gains ajoutés" : IV.length + " investissement" + (IV.length > 1 ? "s" : "");
+    $("ivk-gains").textContent = fcfa(gainsAttente);
+    $("ivk-gains-s").textContent = "pas encore ajoutés au capital";
+    $("ivk-jour").textContent = fcfa(parJour);
+    $("ivk-jour-s").textContent = enCours.length + " projet" + (enCours.length > 1 ? "s" : "") + " en cours";
+    $("ivk-retrait").textContent = fcfa(aAjouter);
+    $("ivk-retrait-s").textContent = prochaine ? "Prochaine fin : " + jour(prochaine.fin) : "";
+}
+
+/* ---------- courbe d'évolution (un point par jour) ---------- */
+const CW = 600, CH = 230, CG = 56, CD = 14, CT = 16, CB = 30;
+function pasJoli(plage) {
+    const brut = plage / 4, p = Math.pow(10, Math.floor(Math.log10(brut)));
+    const n = brut / p;
+    return (n <= 1 ? 1 : n <= 2 ? 2 : n <= 5 ? 5 : 10) * p;
+}
+const etiquette = v => v >= 1000 ? Math.round(v / 1000) + " k" : String(Math.round(v));
+
+function dessiner() {
+    const debut = Math.max(0, JOURS.length - Math.min(ivPeriode, JOURS.length));
+    const pts = JOURS.slice(debut);
+    const vals = pts.map(valeurA);
+    const pas = pasJoli(Math.max(...vals) - Math.min(...vals) || 1);
+    const min = Math.floor(Math.min(...vals) / pas) * pas;
+    const max = Math.max(Math.ceil(Math.max(...vals) / pas) * pas, min + pas);
+    const plage = max - min, n = pts.length;
+    const x = i => CG + (n === 1 ? (CW - CG - CD) / 2 : i * (CW - CG - CD) / (n - 1));
+    const y = v => CT + (CH - CT - CB) * (1 - (v - min) / plage);
+    if (ivChoisi < debut) ivChoisi = debut;
+    const sel = ivChoisi - debut;
+
+    let s = "";
+    for (let v = min; v <= max + 0.1; v += pas) {
+        s += `<line class="grille" x1="${CG}" x2="${CW - CD}" y1="${y(v)}" y2="${y(v)}"/>`;
+        s += `<text class="axe" x="${CG - 8}" y="${y(v) + 4}" text-anchor="end">${etiquette(v)}</text>`;
+    }
+    const lg = pts.map((p, i) => `${x(i)},${y(vals[i])}`).join(" ");
+    s += `<polygon class="aire" points="${x(0)},${CH - CB} ${lg} ${x(n - 1)},${CH - CB}"/>`;
+    s += `<polyline class="trait" points="${lg}"/>`;
+    s += `<line class="repere" x1="${x(sel)}" x2="${x(sel)}" y1="${CT}" y2="${CH - CB}"/>`;
+    pts.forEach((p, i) => {
+        if (IV.some(q => ecart(q.date, p) === 0)) s += `<circle class="marque" cx="${x(i)}" cy="${y(vals[i])}" r="6"/>`;
+    });
+    s += `<circle class="point" cx="${x(sel)}" cy="${y(vals[sel])}" r="7"/>`;
+    const nb = Math.min(5, n);
+    for (let k = 0; k < nb; k++) {
+        const i = nb === 1 ? 0 : Math.round(k * (n - 1) / (nb - 1));
+        const anchor = k === 0 ? "start" : k === nb - 1 ? "end" : "middle";
+        s += `<text class="axe" x="${x(i)}" y="${CH - 8}" text-anchor="${anchor}">${pts[i].toLocaleDateString("fr-FR", { day: "numeric", month: "short" }).replace(".", "")}</text>`;
+    }
+    $("iv-courbe").innerHTML = s;
+    $("iv-courbe")._geo = { debut, x, n };
+    lireJour(ivChoisi);
+}
+function lireJour(i) {
+    const date = JOURS[i];
+    const veille = i > 0 ? JOURS[i - 1] : ajouterJours(date, -1);
+    const zone = $("iv-lecture");
+    zone.innerHTML = "";
+    zone.append(el("span", "iv-date", (i === JOURS.length - 1 ? "Aujourd'hui, " : "") + jour(date)), el("strong", "", fcfa(valeurA(date))));
+    const ul = el("ul");
+    const gainDuJour = gainsA(date) - gainsA(veille);
+    if (gainDuJour > 0) ul.appendChild(el("li", "", "💰 Gains de la journée : + " + fcfa(gainDuJour)));
+    IV.filter(p => ecart(p.date, date) === 0).forEach(p =>
+        ul.appendChild(el("li", "", "➕ Nouvel investissement : " + p.nom.replace("Acquisition des ", "") + " (" + fcfa(p.montant) + "). Les gains démarrent le lendemain.")));
+    IV.filter(p => ecart(p.fin, date) === 0).forEach(p =>
+        ul.appendChild(el("li", "", "🏁 Fin du projet " + p.nom.replace("Acquisition des ", "") + " : les gains peuvent être ajoutés au capital.")));
+    if (!ul.children.length) ul.appendChild(el("li", "", "Aucun gain ce jour-là."));
+    zone.appendChild(ul);
+}
+function choisirDepuisX(clientX) {
+    const svg = $("iv-courbe"), g = svg._geo;
+    if (!g) return;
+    const r = svg.getBoundingClientRect();
+    const px = (clientX - r.left) * (CW / r.width);
+    let meilleur = 0, e = Infinity;
+    for (let i = 0; i < g.n; i++) { const v = Math.abs(g.x(i) - px); if (v < e) { e = v; meilleur = i; } }
+    ivChoisi = g.debut + meilleur;
+    dessiner();
+}
+$("iv-courbe").addEventListener("pointerdown", e => choisirDepuisX(e.clientX));
+$("iv-courbe").addEventListener("pointermove", e => { if (e.buttons || e.pointerType === "mouse") choisirDepuisX(e.clientX); });
+$("iv-courbe").addEventListener("keydown", e => {
+    const g = $("iv-courbe")._geo;
+    if (!g) return;
+    if (e.key === "ArrowLeft" && ivChoisi > g.debut) { ivChoisi--; dessiner(); e.preventDefault(); }
+    if (e.key === "ArrowRight" && ivChoisi < JOURS.length - 1) { ivChoisi++; dessiner(); e.preventDefault(); }
+});
+document.querySelectorAll(".iv-periodes .iv-chip").forEach(b => b.addEventListener("click", () => {
+    ivPeriode = Number(b.dataset.n);
+    document.querySelectorAll(".iv-periodes .iv-chip").forEach(c => c.setAttribute("aria-pressed", c === b));
+    dessiner();
+}));
+
+/* ---------- liste des projets ---------- */
+const FILTRES_IV = [["tous", "Tous"], ["cours", "En cours"], ["termine", "Terminés"]];
+const statutDe = p => termine(p) ? "termine" : "cours";
+
+function rendreFiltresIV() {
+    const zone = $("iv-filtres");
+    zone.innerHTML = "";
+    FILTRES_IV.forEach(([cle, nom]) => {
+        const n = cle === "tous" ? IV.length : IV.filter(p => statutDe(p) === cle).length;
+        const b = el("button", "iv-chip", nom + " (" + n + ")");
+        b.type = "button";
+        b.setAttribute("aria-pressed", cle === ivFiltre);
+        b.addEventListener("click", () => { ivFiltre = cle; rendreFiltresIV(); rendreListeIV(); });
+        zone.appendChild(b);
+    });
+}
+function ajouterAuCapital(p) {
+    const u = utilisateur();
+    const liste = (u.investissements || []).map(x => ({ ...x }));
+    liste[p.idx].transfere = isoJour(auj0());
+    majCompte({ investissements: liste });
+    rendreInvestissements(utilisateur());
+}
+function rendreListeIV() {
+    const zone = $("iv-liste");
+    zone.innerHTML = "";
+    const liste = IV
+        .filter(p => ivFiltre === "tous" || statutDe(p) === ivFiltre)
+        .sort((a, b) => (termine(a) - termine(b)) || (termine(a) ? b.fin - a.fin : a.fin - b.fin));
+    if (!liste.length) {
+        const v = el("div", "iv-vide");
+        v.appendChild(el("p", "", "Aucun projet dans cette catégorie pour le moment."));
+        zone.appendChild(v);
+        return;
+    }
+    liste.forEach(p => {
+        const fini = termine(p), ecoules = joursGagnes(p, AUJ), restant = p.duree - ecoules;
+        const c = el("article", "iv-projet");
+
+        const tete = el("div", "iv-tete");
+        const img = el("img"); img.alt = ""; img.referrerPolicy = "no-referrer";
+        img.addEventListener("error", () => img.replaceWith(el("div", "iv-img-vide", EMOJIS_PROJETS[p.projetId] || "🌱")));
+        img.src = p.img;
+        const bloc = el("div");
+        bloc.append(el("h4", "", p.nom), el("span", "iv-badge " + statutDe(p),
+            fini ? (p.transfere ? "Terminé : gains ajoutés au capital" : "Terminé : gains disponibles") : "En cours : gains chaque jour"));
+        tete.append(img, bloc);
+        c.appendChild(tete);
+
+        const infos = el("div", "iv-infos");
+        const info = (label, valeur, cls) => { const x = el("div", cls); x.append(el("span", "", label), el("strong", "", valeur)); infos.appendChild(x); };
+        info("Montant investi", fcfa(p.montant));
+        info(p.transfere ? "Gains ajoutés au capital" : "Gains accumulés", fcfa(gainsDe(p, AUJ)), "gains");
+        info("Rendement estimé", p.taux + " % par jour");
+        info("Gain par jour", "+ " + fcfa(gainJour(p)), "gains");
+        info("Durée du projet", p.mois + " mois (" + p.duree + " jours)");
+        info("Investi le", jour(p.date));
+        c.appendChild(infos);
+
+        const du = el("div", "iv-duree");
+        const l = el("div", "l");
+        l.append(el("span", "", "Jour " + ecoules + " sur " + p.duree),
+            el("span", "", fini ? "Durée terminée" : restant + " jour" + (restant > 1 ? "s" : "") + " restant" + (restant > 1 ? "s" : "")));
+        const barre = el("div", "iv-barre" + (fini ? " finie" : "")), rempli = el("div");
+        rempli.style.width = Math.round(ecoules / p.duree * 100) + "%";
+        barre.appendChild(rempli);
+        du.append(l, barre);
+        c.appendChild(du);
+
+        const r = el("p", "iv-retrait");
+        r.append(fini ? "Projet terminé le " : "Gains à ajouter au capital à partir du ", el("strong", "", jour(p.fin)), ".");
+        c.appendChild(r);
+
+        if (fini) {
+            if (p.transfere) {
+                c.appendChild(el("p", "iv-retrait", "✓ " + fcfa(gainsDe(p, AUJ)) + " ajoutés à mon capital le " + jour(p.transfere) + "."));
+            } else {
+                const btn = el("button", "iv-bouton", "Retirer " + fcfa(gainsDe(p, AUJ)));
+                btn.type = "button";
+                btn.addEventListener("click", () => ajouterAuCapital(p));
+                c.appendChild(btn);
+            }
+        }
+
+        const det = el("details");
+        det.appendChild(el("summary", "", "Voir mes gains jour par jour"));
+        const MAX = 14;
+        if (ecoules === 0) det.appendChild(el("p", "txt", "Le premier gain arrive demain."));
+        else {
+            const ul = el("ul");
+            for (let i = ecoules; i > Math.max(0, ecoules - MAX); i--) {
+                const li = el("li");
+                li.append(el("span", "", jour(ajouterJours(p.date, i))), el("strong", "", "+ " + fcfa(gainJour(p))));
+                ul.appendChild(li);
+            }
+            det.appendChild(ul);
+        }
+        if (ecoules > MAX) det.appendChild(el("p", "txt", "… et " + (ecoules - MAX) + " jours plus tôt (premier gain le " + jour(ajouterJours(p.date, 1)) + ")."));
+        det.appendChild(el("p", "txt", "Financement du projet : " + Math.round(p.collecte / p.objectif * 100) + " % (" + p.collecte.toLocaleString("fr-FR") + " sur " + fcfa(p.objectif) + ")."));
+        if (p.projetId) {
+            const a = el("a", "invest-button", "Voir le projet");
+            a.href = "#" + p.projetId;
+            a.style.cssText = "margin-top:12px;padding:10px 20px;font-size:14px";
+            det.appendChild(a);
+        }
+        c.appendChild(det);
+        zone.appendChild(c);
+    });
+}
+function rendreInvestissements(u) {
+    chargerIV(u);
+    $("iv-vide").hidden = IV.length > 0;
+    $("iv-contenu").hidden = IV.length === 0;
+    if (!IV.length) return;
+    const premier = new Date(Math.min(...IV.map(p => p.date)));
+    JOURS = [];
+    for (let i = 0; i <= Math.max(0, ecart(premier, AUJ)); i++) JOURS.push(ajouterJours(premier, i));
+    ivChoisi = JOURS.length - 1;
+    rendreEntete();
+    dessiner();
+    rendreFiltresIV();
+    rendreListeIV();
+}
+
+/* ---------- locations ---------- */
+function rendreLocations(u) {
+    const loc = (u.locations || []).filter(i => mpFiltre === "tous" || (i.statut || "en cours") === mpFiltre);
+    const zone = $("mp-liste");
+    zone.innerHTML = "";
+    document.querySelectorAll("#iv-locations .mp-chip").forEach(b => b.classList.toggle("on", b.dataset.filtre === mpFiltre));
+    if (!loc.length) {
+        const vide = el("div", "pf-empty");
+        vide.appendChild(el("p", "", "Aucune location à afficher ici pour le moment."));
+        zone.appendChild(vide);
+        return;
+    }
+    loc.forEach(i => {
+        const statut = i.statut || "en cours";
+        const carte = el("div", "mp-item");
+        const haut = el("div", "mp-top");
+        haut.append(el("h4", "", i.equipement),
+            el("span", "mp-badge " + (statut === "terminé" ? "termine" : "en-cours"), statut === "terminé" ? "Terminé" : "En cours"));
+        carte.appendChild(haut);
+        carte.append(ligne("Début", i.debut ? jour(versDate(i.debut)) : "—"), ligne("Fin", i.fin ? jour(versDate(i.fin)) : "—"), ligne("Coût de la location", fcfa(i.montant)));
+        zone.appendChild(carte);
+    });
+}
+
+function rendreMesProjets() {
+    const u = utilisateur();
+    if (!u) return;
+    $("mp-tab-inv").textContent = "Investissements (" + (u.investissements || []).length + ")";
+    $("mp-tab-loc").textContent = "Locations (" + (u.locations || []).length + ")";
+    document.querySelectorAll(".mp-tab").forEach(b => b.classList.toggle("on", b.dataset.onglet === mpOnglet));
+    $("iv-investissements").hidden = mpOnglet !== "investissements";
+    $("iv-locations").hidden = mpOnglet !== "locations";
+    if (mpOnglet === "investissements") rendreInvestissements(u);
+    else rendreLocations(u);
+}
+document.querySelectorAll("[data-onglet-lien]").forEach(a => a.addEventListener("click", () => {
+    mpOnglet = a.dataset.ongletLien;
+    mpFiltre = "tous";
+}));
+$("mes-projets").addEventListener("click", e => {
+    const t = e.target.closest(".mp-tab"), c = e.target.closest(".mp-chip");
+    if (t) mpOnglet = t.dataset.onglet;
+    else if (c) mpFiltre = c.dataset.filtre;
+    else return;
+    rendreMesProjets();
+});
+
+/* ============================================================
+   HISTORIQUE DES MOUVEMENTS
+============================================================ */
+let hiFiltre = "tous";
+const FILTRES_HI = [["tous", "Tous"], ["invest", "Investissements"], ["gains", "Gains"], ["location", "Locations"]];
+function mouvements(u) {
+    chargerIV(u);
+    const ev = [];
+    if (u.date) ev.push({ date: new Date(u.date), type: "compte", groupe: "tous", icone: "🎉", titre: "Création du compte", sous: "Bienvenue sur AGRIVEST" });
+    IV.forEach(p => {
+        ev.push({ date: p.date, ordre: 1, type: "invest", groupe: "invest", icone: "🌱", titre: "Investissement", sous: p.nom + " · " + p.taux + " % par jour pendant " + p.mois + " mois", montant: p.montant, signe: "" });
+        if (p.fin <= AUJ) ev.push({ date: p.fin, ordre: 2, type: "fin", groupe: "invest", icone: "🏁", titre: "Projet terminé", sous: p.nom + " · gains : " + fcfa(gainsDe(p, AUJ)) });
+        if (p.transfere) ev.push({ date: p.transfere, ordre: 3, type: "gains", groupe: "gains", icone: "💰", titre: "Gains ajoutés au capital", sous: p.nom, montant: gainsDe(p, AUJ), signe: "+" });
+    });
+    (u.locations || []).forEach(l => {
+        if (l.debut) ev.push({ date: versDate(l.debut), ordre: 1, type: "location", groupe: "location", icone: "🚜", titre: "Location", sous: l.equipement, montant: l.montant, signe: "−" });
+    });
+    (u.retraits || []).forEach(r => ev.push({ date: versDate(r.date), ordre: 4, type: "retrait", groupe: "gains", icone: "⬇️", titre: "Retrait", sous: "Vers votre compte", montant: r.montant, signe: "−" }));
+    return ev.sort((a, b) => (b.date - a.date) || ((b.ordre || 0) - (a.ordre || 0)));
+}
+function rendreHistorique() {
+    const u = utilisateur();
+    if (!u) return;
+    const tous = mouvements(u);
+    const zf = $("hi-filtres");
+    zf.innerHTML = "";
+    FILTRES_HI.forEach(([cle, nom]) => {
+        const n = cle === "tous" ? tous.length : tous.filter(e => e.groupe === cle).length;
+        const b = el("button", "iv-chip", nom + " (" + n + ")");
+        b.type = "button";
+        b.setAttribute("aria-pressed", cle === hiFiltre);
+        b.addEventListener("click", () => { hiFiltre = cle; rendreHistorique(); });
+        zf.appendChild(b);
+    });
+    const liste = tous.filter(e => hiFiltre === "tous" || e.groupe === hiFiltre);
+    const zone = $("hi-liste");
+    zone.innerHTML = "";
+    if (!liste.length) {
+        zone.appendChild(el("p", "pf-empty", "Aucun mouvement dans cette catégorie pour le moment."));
+        return;
+    }
+    let moisCourant = "";
+    liste.forEach(e => {
+        const mois = e.date.toLocaleDateString("fr-FR", { month: "long", year: "numeric" });
+        if (mois !== moisCourant) { zone.appendChild(el("p", "hi-mois", mois)); moisCourant = mois; }
+        const l = el("div", "hi-ligne");
+        const texte = el("div", "hi-texte");
+        texte.append(el("strong", "", e.titre), el("span", "", jour(e.date) + " · " + e.sous));
+        l.append(el("div", "hi-icone", e.icone), texte);
+        if (e.montant !== undefined) l.appendChild(el("div", "hi-montant " + (e.signe === "+" ? "plus" : e.signe === "−" ? "moins" : ""), (e.signe ? e.signe + " " : "") + fcfa(e.montant)));
+        zone.appendChild(l);
+    });
+}
+
+/* ============================================================
+   SIMULATEUR DE GAINS (pages projets)
+============================================================ */
+document.querySelectorAll(".simu").forEach(s => {
+    const taux = Number(s.dataset.taux), jours = Number(s.dataset.mois) * 30, minimum = Number(s.dataset.min);
+    const champ = s.querySelector("input");
+    const calculer = () => {
+        const m = Math.max(0, Number(champ.value) || 0), g = m * taux / 100;
+        const trop = m < minimum;
+        const msg = s.querySelector(".simu-min");
+        msg.hidden = !trop;
+        msg.textContent = "Le montant minimum pour ce projet est de " + fcfa(minimum) + ".";
+        s.querySelector(".simu-jour").textContent = trop ? "—" : fcfa(g);
+        s.querySelector(".simu-gain").textContent = trop ? "—" : fcfa(g * jours);
+        s.querySelector(".simu-fin").textContent = trop ? "—" : fcfa(m + g * jours);
+    };
+    champ.addEventListener("input", calculer);
+    s.querySelectorAll(".simu-chip").forEach(b => b.addEventListener("click", () => { champ.value = b.dataset.m; calculer(); }));
+    calculer();
+});
+
+/* ============================================================
+   DONNÉES DE DÉMONSTRATION (à retirer avant la mise en ligne)
+   #demo : ajoute des investissements d'exemple au compte connecté
+   #demo-effacer : les supprime
+============================================================ */
+function demo(effacer) {
+    if (!utilisateur()) { location.hash = "connexion"; notifier("Connectez-vous d'abord pour charger la démonstration."); return; }
+    const dep = n => isoJour(ajouterJours(auj0(), -n));
+    if (effacer) {
+        majCompte({ investissements: [], locations: [] });
+        notifier("Données de démonstration effacées.");
+    } else {
+        majCompte({
+            investissements: [
+                { projetId: "projet-4", montant: 8000, date: dep(118), transfere: dep(87) },
+                { projetId: "projet-3", montant: 30000, date: dep(72) },
+                { projetId: "projet-5", montant: 20000, date: dep(47) },
+                { projetId: "projet-2", montant: 15000, date: dep(35) },
+                { projetId: "projet-4", montant: 5000, date: dep(26) },
+                { projetId: "projet-1", montant: 10000, date: dep(11) }
+            ],
+            locations: [{ equipement: "Motopompe agricole", debut: dep(20), fin: dep(17), montant: 6000, statut: "terminé" }]
+        });
+        notifier("Données de démonstration chargées.");
+    }
+    mpOnglet = "investissements";
+    location.hash = effacer ? "espace" : "mes-projets";
+}
+
+/* ============================================================
+   PARTICIPER AU FINANCEMENT : cinq projets AGRIVEST
+   Chaque bouton ouvre la même interface avec les données du projet choisi.
+============================================================ */
+const PAIEMENT_PAYS = [
+    { n: "Cameroun", c: "237", f: "🇨🇲" },
+    { n: "Côte d'Ivoire", c: "225", f: "🇨🇮" },
+    { n: "Bénin", c: "229", f: "🇧🇯" },
+    { n: "Sénégal", c: "221", f: "🇸🇳" },
+    { n: "Mali", c: "223", f: "🇲🇱" },
+    { n: "Burkina Faso", c: "226", f: "🇧🇫" },
+    { n: "Guinée", c: "224", f: "🇬🇳" },
+    { n: "RD Congo", c: "243", f: "🇨🇩" },
+    { n: "Centrafrique", c: "236", f: "🇨🇫" },
+    { n: "Ghana", c: "233", f: "🇬🇭" },
+    { n: "Togo", c: "228", f: "🇹🇬" }, { n: "Niger", c: "227", f: "🇳🇪" }, { n: "Congo", c: "242", f: "🇨🇬" },
+    { n: "Gabon", c: "241", f: "🇬🇦" }, { n: "Tchad", c: "235", f: "🇹🇩" }, { n: "Nigeria", c: "234", f: "🇳🇬" },
+    { n: "France", c: "33", f: "🇫🇷" }, { n: "Belgique", c: "32", f: "🇧🇪" }, { n: "Canada / États-Unis", c: "1", f: "🇨🇦" }
+];
+const PAIEMENT_PROJETS = {
+  1: { title: "Acquisition des tracteurs agricoles", shortTitle: "Tracteur agricole", description: "Ce projet vise à financer l'acquisition des tracteurs agricoles destinés à être loués aux agriculteurs.", image: "https://i.postimg.cc/15FG0CSJ/140-2.jpg", duration: 3, minimum: 10000, cost: 5000000, collected: 2500000 },
+  2: { title: "Acquisition des moissonneuses agricoles", shortTitle: "Moissonneuse agricole", description: "Ce projet vise à financer l'acquisition des moissonneuses agricoles destinées à faciliter les travaux de récolte.", image: "https://i.postimg.cc/8CYmDjVP/51ca2544-6-tout-savoir-sur-les-moissonneuses-de-demain-itw-d-aurelien-pichard-new-holland-1000x562.jpg", duration: 5, minimum: 10000, cost: 8000000, collected: 3200000 },
+  3: { title: "Acquisition des motoculteurs agricoles", shortTitle: "Motoculteur agricole", description: "Ce projet vise à financer l'acquisition des motoculteurs agricoles destinés à faciliter la préparation des sols et les travaux de culture.", image: "https://i.postimg.cc/SRf9XKHb/Cheap-Price-173f-Diesel-Engine-Agriculture-Farm-Crawler-Walking-Tractor-Mini.webp", duration: 1, minimum: 5000, cost: 2000000, collected: 1500000 },
+  4: { title: "Acquisition des motopompes agricoles", shortTitle: "Motopompe agricole", description: "Ce projet vise à financer l'acquisition des motopompes agricoles destinées à faciliter l'irrigation des cultures.", image: "https://i.postimg.cc/6p88b6J7/motopompe-essence-prix-en-fcfa-4-pouces-7-5-hp-ingco-gwp412-100-mm-3.jpg", duration: 1, minimum: 5000, cost: 1500000, collected: 750000 },
+  5: { title: "Acquisition des remorques agricoles", shortTitle: "Remorque agricole", description: "Ce projet vise à financer l'acquisition des remorques agricoles destinées au transport des récoltes et du matériel agricole.", image: "https://i.postimg.cc/43XrNyfY/remorque-agricole-0.jpg", duration: 2, minimum: 10000, cost: 3000000, collected: 1200000 }
+};
+const fcfaPaiement = n => new Intl.NumberFormat("fr-FR").format(n) + " FCFA";
+let paiementInitialise = false;
+
+function initialiserPageFinancement(idProjet) {
+  const projet = PAIEMENT_PROJETS[idProjet] || PAIEMENT_PROJETS[1];
+  const image = document.getElementById("projectImage");
+  if (!image) return;
+  document.getElementById("projectTitle").textContent = projet.title;
+  document.getElementById("projectDescription").textContent = projet.description;
+  image.src = projet.image;
+  image.alt = projet.shortTitle;
+  document.getElementById("projectCost").textContent = fcfaPaiement(projet.cost);
+  document.getElementById("projectCollected").textContent = fcfaPaiement(projet.collected);
+  document.getElementById("projectRemaining").textContent = fcfaPaiement(projet.cost - projet.collected);
+  document.getElementById("projectDuration").textContent = projet.duration + (projet.duration > 1 ? " mois" : " mois");
+  document.getElementById("summaryProject").textContent = projet.shortTitle;
+
+  const phoneCountry = document.getElementById("phoneCountry");
+  if (!paiementInitialise) {
+    PAIEMENT_PAYS.forEach((p, i) => {
+      const option = document.createElement("option");
+      option.value = String(i);
+      option.textContent = p.f + " " + p.n + " (+" + p.c + ")";
+      phoneCountry.appendChild(option);
+    });
+    phoneCountry.value = "0";
+    document.getElementById("network").addEventListener("change", e => {
+      document.getElementById("summaryNetwork").textContent = e.target.value || "Non sélectionné";
+    });
+    document.getElementById("amount").addEventListener("input", e => {
+      const v = Number(e.target.value);
+      document.getElementById("summaryAmount").textContent = v > 0 ? fcfaPaiement(v) : "0 FCFA";
+    });
+    document.querySelectorAll("#participer [data-amount]").forEach(btn => {
+      btn.addEventListener("click", () => {
+        const field = document.getElementById("amount");
+        field.value = btn.dataset.amount;
+        field.dispatchEvent(new Event("input"));
+      });
+    });
+    document.getElementById("investmentForm").addEventListener("submit", e => {
+      e.preventDefault();
+      const message = document.getElementById("formMessage");
+      message.className = "form-message";
+      message.textContent = "";
+      const currentId = Number(window.agrivestPaymentProject || 1);
+      const currentProject = PAIEMENT_PROJETS[currentId];
+      const country = PAIEMENT_PAYS[Number(phoneCountry.value)];
+      const digits = document.getElementById("phone").value.replace(/\D/g, "");
+      const amount = Number(document.getElementById("amount").value);
+      const network = document.getElementById("network").value;
+      if (!network) { message.className = "form-message error"; message.textContent = "Veuillez choisir MTN Mobile Money ou Orange Money."; return; }
+      if (!country || digits.length < 6 || digits.length > 15) { message.className = "form-message error"; message.textContent = "Veuillez choisir un pays et saisir un numéro valide."; return; }
+      if (!Number.isFinite(amount) || amount < currentProject.minimum) { message.className = "form-message error"; message.textContent = "Le montant minimum pour ce projet est de " + fcfaPaiement(currentProject.minimum) + "."; return; }
+      if (amount > currentProject.cost - currentProject.collected) { message.className = "form-message error"; message.textContent = "Le montant dépasse le financement restant pour ce projet."; return; }
+      const fullPhone = "+" + country.c + " " + digits;
+      message.className = "form-message success";
+      message.textContent = "Votre demande de participation a été préparée pour " + currentProject.shortTitle + ", avec " + network + ", au montant de " + fcfaPaiement(amount) + ". Numéro : " + fullPhone + ". Aucun paiement réel n'a été effectué.";
+    });
+    paiementInitialise = true;
+  }
+  const amountField = document.getElementById("amount");
+  amountField.min = projet.minimum;
+  amountField.value = "";
+  amountField.placeholder = "Minimum " + fcfaPaiement(projet.minimum);
+  document.querySelectorAll("#participer [data-amount]").forEach(btn => {
+    btn.hidden = Number(btn.dataset.amount) < projet.minimum;
+  });
+  document.getElementById("summaryAmount").textContent = "0 FCFA";
+  document.getElementById("formMessage").textContent = "";
+}
+
+function routeur() {
+    const h = location.hash.slice(1);
+    if (h === "demo" || h === "demo-effacer") { demo(h === "demo-effacer"); return; }
+    afficher();
+}
+
+/* ============================================================
+   LOUER DU MATÉRIEL : 9 équipements
+   Prix d'exemple (FCFA par jour) à remplacer.
+   "img" : mettre un lien postimg pour afficher une photo.
+============================================================ */
+const LM_MATERIEL = [
+    { nom: "Pulvérisateur (spray)", cat: "Traitement & engrais", icone: "💦", img: "", prix: 2500, desc: "Pour traiter vos cultures et appliquer l'engrais liquide ou les produits de protection, sans vous fatiguer." },
+    { nom: "Épandeur d'engrais", cat: "Traitement & engrais", icone: "🌾", img: "", prix: 2000, desc: "Répartit l'engrais en granulés ou en poudre de façon régulière sur toute la parcelle." },
+    { nom: "Débroussailleuse", cat: "Entretien des champs", icone: "🪓", img: "", prix: 4000, desc: "Nettoie rapidement les broussailles et les mauvaises herbes avant la mise en culture." },
+    { nom: "Désherbeuse", cat: "Entretien des champs", icone: "🌿", img: "", prix: 2000, desc: "Enlève les mauvaises herbes entre les lignes de culture sans abîmer vos plants." },
+    { nom: "Faucheuse", cat: "Entretien des champs", icone: "🌱", img: "", prix: 6000, desc: "Coupe l'herbe, le fourrage et certaines céréales sur de grandes surfaces." },
+    { nom: "Semoir manuel", cat: "Semis & irrigation", icone: "🌰", img: "", prix: 2000, desc: "Sème vos graines à la bonne profondeur et au bon écartement, ligne après ligne." },
+    { nom: "Kit d'irrigation goutte-à-goutte", cat: "Semis & irrigation", icone: "💧", img: "", prix: 4000, desc: "Arrose vos plants au pied, en économisant l'eau et le temps d'arrosage." },
+    { nom: "Égreneuse à maïs", cat: "Récolte & transport", icone: "🌽", img: "", prix: 5000, desc: "Sépare rapidement les grains de maïs des épis après la récolte." },
+    { nom: "Brouette motorisée", cat: "Récolte & transport", icone: "🛒", img: "", prix: 8000, desc: "Transporte récoltes, engrais et charges lourdes dans les champs, sans effort." }
+];
+const LM_CATEGORIES = ["Tous", ...new Set(LM_MATERIEL.map(m => m.cat))];
+let lmFiltre = "Tous";
+
+function lmRendreFiltres() {
+    const zone = $("lm-filtres");
+    zone.innerHTML = "";
+    LM_CATEGORIES.forEach(c => {
+        const n = c === "Tous" ? LM_MATERIEL.length : LM_MATERIEL.filter(m => m.cat === c).length;
+        const b = el("button", "lm-chip", c + " (" + n + ")");
+        b.type = "button";
+        b.setAttribute("aria-pressed", c === lmFiltre);
+        b.addEventListener("click", () => { lmFiltre = c; lmRendreFiltres(); lmRendreGrille(); });
+        zone.appendChild(b);
+    });
+}
+function lmRendreGrille() {
+    const zone = $("lm-grille");
+    zone.innerHTML = "";
+    LM_MATERIEL.filter(m => lmFiltre === "Tous" || m.cat === lmFiltre).forEach(m => {
+        const c = el("article", "lm-carte");
+        const v = el("div", "lm-visuel");
+        if (m.img) {
+            const img = el("img"); img.alt = m.nom; img.referrerPolicy = "no-referrer";
+            img.addEventListener("error", () => { v.textContent = m.icone; });
+            img.src = m.img;
+            v.appendChild(img);
+        } else { v.textContent = m.icone; v.setAttribute("aria-hidden", "true"); }
+        const corps = el("div", "lm-corps");
+        const prix = el("div", "lm-prix");
+        prix.append(el("span", "", "Prix par jour"), el("strong", "", fcfa(m.prix)));
+        const b = el("button", "lm-bouton", "Louer ce matériel");
+        b.type = "button";
+        b.addEventListener("click", () => lmOuvrir(m));
+        corps.append(el("span", "lm-cat", m.cat), el("h2", "", m.nom), el("p", "lm-desc", m.desc), el("span", "lm-dispo", "Disponible"), prix, b);
+        c.append(v, corps);
+        zone.appendChild(c);
+    });
+}
+function lmOuvrir(m) {
+    const z = $("lm-dlg-contenu");
+    z.innerHTML = `
+        <div class="lm-dlg-tete">
+            <h3 id="lm-dlg-titre"></h3>
+            <button type="button" class="lm-fermer" aria-label="Fermer">✕</button>
+        </div>
+        <p class="lm-sous">Remplissez votre demande, nous vous contactons pour confirmer.</p>
+        <form id="lm-f" novalidate>
+            <label for="lm-nom">Votre nom</label>
+            <input id="lm-nom" type="text" autocomplete="name" maxlength="60">
+            <label for="lm-tel">Téléphone</label>
+            <div class="lm-tel">
+                <select id="lm-pays" aria-label="Pays (indicatif téléphonique)"></select>
+                <input id="lm-tel" type="tel" autocomplete="tel-national" maxlength="20" placeholder="Votre numéro">
+            </div>
+
+            <label for="lm-lieu">Lieu d'utilisation (village, ville)</label>
+            <input id="lm-lieu" type="text" maxlength="80">
+            <div class="lm-deux">
+                <div><label for="lm-date">Date de début</label><input id="lm-date" type="date"></div>
+                <div>
+                    <label for="lm-jours">Nombre de jours</label>
+                    <div class="lm-jours">
+                        <button type="button" id="lm-moins" aria-label="Un jour de moins">−</button>
+                        <input id="lm-jours" type="number" min="1" max="30" value="1" inputmode="numeric">
+                        <button type="button" id="lm-plus" aria-label="Un jour de plus">+</button>
+                    </div>
+                </div>
+            </div>
+            <div class="lm-recap" aria-live="polite">
+                <div><span>Prix par jour</span><strong id="lm-r-prix"></strong></div>
+                <div><span>Période</span><strong id="lm-r-periode"></strong></div>
+                <div class="lm-total"><span>Total estimé</span><strong id="lm-r-total"></strong></div>
+            </div>
+            <p class="lm-erreur" id="lm-err" role="alert"></p>
+            <button type="submit" class="lm-bouton">Envoyer ma demande</button>
+        </form>`;
+    $("lm-dlg-titre").textContent = "Louer : " + m.nom;
+    const sel = $("lm-pays");
+    LM_PAYS.forEach((p, i) => { const o = el("option", "", p.f + " +" + p.c); o.value = i; sel.appendChild(o); });
+    sel.value = 0;
+    const u = utilisateur();
+    if (u) {
+        $("lm-nom").value = u.nom || "";
+        const brut = String(u.tel || "").replace(/[^\d+]/g, "");
+        const chiffres = brut.replace(/\D/g, "");
+        const trouve = brut.startsWith("+") ? LM_PAYS.map((p, i) => ({ p, i })).sort((a, b) => b.p.c.length - a.p.c.length).find(x => chiffres.startsWith(x.p.c)) : null;
+        if (trouve) { sel.value = trouve.i; $("lm-tel").value = chiffres.slice(trouve.p.c.length); }
+        else $("lm-tel").value = chiffres;
+    }
+    const dateIn = $("lm-date"), joursIn = $("lm-jours");
+    dateIn.min = isoJour(auj0());
+    dateIn.value = isoJour(ajouterJours(auj0(), 1));
+    const lireJours = () => Math.min(30, Math.max(1, Math.round(Number(joursIn.value) || 1)));
+    const calcul = () => {
+        const n = lireJours();
+        $("lm-r-prix").textContent = fcfa(m.prix);
+        $("lm-r-total").textContent = fcfa(m.prix * n);
+        if (dateIn.value) {
+            const d0 = parseJour(dateIn.value), d1 = ajouterJours(d0, n - 1);
+            $("lm-r-periode").textContent = n === 1 ? "Le " + jour(d0) : "Du " + jour(d0) + " au " + jour(d1);
+        } else $("lm-r-periode").textContent = "—";
+    };
+    ["input", "change"].forEach(ev => { dateIn.addEventListener(ev, calcul); joursIn.addEventListener(ev, calcul); });
+    $("lm-moins").addEventListener("click", () => { joursIn.value = Math.max(1, lireJours() - 1); calcul(); });
+    $("lm-plus").addEventListener("click", () => { joursIn.value = Math.min(30, lireJours() + 1); calcul(); });
+    z.querySelector(".lm-fermer").addEventListener("click", () => $("lm-dlg").close());
+    $("lm-f").addEventListener("submit", e => {
+        e.preventDefault();
+        const nom = $("lm-nom").value.trim(), lieu = $("lm-lieu").value.trim();
+        const local = $("lm-tel").value.replace(/\D/g, "");
+        const tel = "+" + LM_PAYS[sel.value].c + " " + local;
+        const err = $("lm-err");
+        if (nom.length < 2) return err.textContent = "Indiquez votre nom.";
+        if (local.length < 6) return err.textContent = "Indiquez un numéro de téléphone valide.";
+        if (lieu.length < 2) return err.textContent = "Indiquez le lieu d'utilisation.";
+        if (!dateIn.value || parseJour(dateIn.value) < auj0()) return err.textContent = "Choisissez une date de début valide.";
+        lmConfirmer(m, lireJours(), parseJour(dateIn.value), lieu, nom, tel);
+    });
+    calcul();
+    $("lm-dlg").showModal();
+}
+// Pays classés : d'abord ceux où MTN Mobile Money et/ou Orange Money existent, ensuite les autres
+const LM_PAYS = [
+    { n: "Cameroun", c: "237", f: "🇨🇲" },
+    { n: "Côte d'Ivoire", c: "225", f: "🇨🇮" },
+    { n: "Bénin", c: "229", f: "🇧🇯" },
+    { n: "Sénégal", c: "221", f: "🇸🇳" },
+    { n: "Mali", c: "223", f: "🇲🇱" },
+    { n: "Burkina Faso", c: "226", f: "🇧🇫" },
+    { n: "Guinée", c: "224", f: "🇬🇳" },
+    { n: "RD Congo", c: "243", f: "🇨🇩" },
+    { n: "Centrafrique", c: "236", f: "🇨🇫" },
+    { n: "Ghana", c: "233", f: "🇬🇭" },
+    { n: "Togo", c: "228", f: "🇹🇬" }, { n: "Niger", c: "227", f: "🇳🇪" }, { n: "Congo", c: "242", f: "🇨🇬" },
+    { n: "Gabon", c: "241", f: "🇬🇦" }, { n: "Tchad", c: "235", f: "🇹🇩" }, { n: "Nigeria", c: "234", f: "🇳🇬" },
+    { n: "France", c: "33", f: "🇫🇷" }, { n: "Belgique", c: "32", f: "🇧🇪" }, { n: "Canada / États-Unis", c: "1", f: "🇨🇦" }
+];
+const LM_WHATSAPP = "237658443851";   // numéro WhatsApp qui reçoit les demandes (indicatif + numéro, sans + ni espaces)
+
+function lmMessage(m, n, debut, lieu, nom, tel) {
+    const fin = ajouterJours(debut, n - 1);
+    return [
+        "Bonjour AGRIVEST, je souhaite louer du matériel.",
+        "",
+        "Matériel : " + m.nom,
+        "Prix par jour : " + fcfa(m.prix),
+        "Durée : " + n + " jour" + (n > 1 ? "s" : "") + (n === 1 ? " (le " + jour(debut) + ")" : " (du " + jour(debut) + " au " + jour(fin) + ")"),
+        "Lieu d'utilisation : " + lieu,
+        "Total estimé : " + fcfa(m.prix * n),
+        "",
+        "Nom : " + nom,
+        "Téléphone : " + tel
+    ].join("\n");
+}
+function lmConfirmer(m, n, debut, lieu, nom, tel) {
+    const lien = "https://wa.me/" + LM_WHATSAPP + "?text=" + encodeURIComponent(lmMessage(m, n, debut, lieu, nom, tel));
+    const z = $("lm-dlg-contenu");
+    z.innerHTML = "";
+    const s = el("div", "lm-succes");
+    s.append(el("div", "lm-coche", "✓"), el("h3", "", "Votre demande est prête"),
+        el("p", "", m.nom + " · " + n + " jour" + (n > 1 ? "s" : "") + " · " + fcfa(m.prix * n) + "."),
+        el("p", "", "WhatsApp s'ouvre avec votre message. Appuyez sur « Envoyer » dans WhatsApp pour que nous recevions votre demande."));
+    const a = el("a", "lm-bouton", "Ouvrir WhatsApp");
+    a.href = lien; a.target = "_blank"; a.rel = "noopener";
+    const b = el("button", "lm-bouton lm-gris", "Fermer");
+    b.type = "button";
+    b.addEventListener("click", () => $("lm-dlg").close());
+    s.append(a, b);
+    z.appendChild(s);
+    window.open(lien, "_blank", "noopener");
+}
+$("lm-dlg").addEventListener("click", e => { if (e.target === $("lm-dlg")) $("lm-dlg").close(); });
+lmRendreFiltres();
+lmRendreGrille();
+
+// Boutons dont la page n'existe pas encore
+document.addEventListener("click", e => {
+    const paiementLien = e.target.closest('a[href^="#participer-"]');
+    if (paiementLien && !utilisateur()) {
+        e.preventDefault();
+        location.hash = "inscription";
+        notifier("🔒 Crée ton compte pour participer au financement.");
+        return;
+    }
+    const lien = e.target.closest('a[href="#"]');
+    if (!lien) return;
+    e.preventDefault();
+    // Bouton "Participer au financement" : compte requis
+    if (lien.classList.contains("invest-button") && !utilisateur()) {
+        location.hash = "inscription";
+        notifier("🔒 Crée ton compte pour participer au financement.");
+        return;
+    }
+    notifier("🚧 Cette page sera bientôt disponible.");
+});
+window.addEventListener("hashchange", routeur);
+routeur();
+</script>
+
+</body>
+
+</html>
